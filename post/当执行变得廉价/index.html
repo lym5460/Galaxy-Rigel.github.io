@@ -1,0 +1,555 @@
+<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>当执行变得廉价：AI 时代的工作方式 | 山水庄园</title><meta name="keywords" content="AI,Agent,工作方式,思考"><meta name="author" content="Rigel"><meta name="copyright" content="Rigel"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="最近一段时间，我一直在深度体验一类新的 AI 产品——以 Orca 为代表的 Bot 形态的 Agent。 用了一段时间之后，我越来越强烈地感受到，AI 正在改变我们对工作的基本认知。 过去一年，我们一直在讨论 AI 如何提高研发效率，如何让一个程序员完成过去几个人的工作。但今天，我觉得我们可能需要换一个角度来思考这个问题。  如果有一天，你一天什么都不干，你负责的工作依然能够正常推进，甚至完成得">
+<meta property="og:type" content="article">
+<meta property="og:title" content="当执行变得廉价：AI 时代的工作方式">
+<meta property="og:url" content="http://www.lym5460.com/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/index.html">
+<meta property="og:site_name" content="山水庄园">
+<meta property="og:description" content="最近一段时间，我一直在深度体验一类新的 AI 产品——以 Orca 为代表的 Bot 形态的 Agent。 用了一段时间之后，我越来越强烈地感受到，AI 正在改变我们对工作的基本认知。 过去一年，我们一直在讨论 AI 如何提高研发效率，如何让一个程序员完成过去几个人的工作。但今天，我觉得我们可能需要换一个角度来思考这个问题。  如果有一天，你一天什么都不干，你负责的工作依然能够正常推进，甚至完成得">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="http://www.lym5460.com/img/ai-work-cover.jpg">
+<meta property="article:published_time" content="2026-12-25T09:32:48.000Z">
+<meta property="article:modified_time" content="2026-12-25T09:32:48.000Z">
+<meta property="article:author" content="Rigel">
+<meta property="article:tag" content="AI">
+<meta property="article:tag" content="Agent">
+<meta property="article:tag" content="工作方式">
+<meta property="article:tag" content="思考">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="http://www.lym5460.com/img/ai-work-cover.jpg"><link rel="shortcut icon" href="/img/favicon.png"><link rel="canonical" href="http://www.lym5460.com/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//fonts.googleapis.com" crossorigin=""/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/node-snackbar/dist/snackbar.min.css" media="print" onload="this.media='all'"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web&amp;display=swap" media="print" onload="this.media='all'"><script>const GLOBAL_CONFIG = { 
+  root: '/',
+  algolia: undefined,
+  localSearch: {"path":"search.xml","languages":{"hits_empty":"找不到您查询的内容：${query}"}},
+  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
+  noticeOutdate: undefined,
+  highlight: {"plugin":"highlighjs","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":300},
+  copy: {
+    success: '复制成功',
+    error: '复制错误',
+    noSupport: '浏览器不支持'
+  },
+  relativeDate: {
+    homepage: false,
+    post: false
+  },
+  runtime: '天',
+  date_suffix: {
+    just: '刚刚',
+    min: '分钟前',
+    hour: '小时前',
+    day: '天前',
+    month: '个月前'
+  },
+  copyright: undefined,
+  lightbox: 'fancybox',
+  Snackbar: {"chs_to_cht":"你已切换为繁体","cht_to_chs":"你已切换为简体","day_to_night":"你已切换为深色模式","night_to_day":"你已切换为浅色模式","bgLight":"#49b1f5","bgDark":"#121212","position":"bottom-left"},
+  source: {
+    jQuery: 'https://cdn.jsdelivr.net/npm/jquery@latest/dist/jquery.min.js',
+    justifiedGallery: {
+      js: 'https://cdn.jsdelivr.net/npm/justifiedGallery/dist/js/jquery.justifiedGallery.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/justifiedGallery/dist/css/justifiedGallery.min.css'
+    },
+    fancybox: {
+      js: 'https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@latest/dist/jquery.fancybox.min.js',
+      css: 'https://cdn.jsdelivr.net/npm/@fancyapps/fancybox@latest/dist/jquery.fancybox.min.css'
+    }
+  },
+  isPhotoFigcaption: false,
+  islazyload: false,
+  isanchor: true
+}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
+  title: '当执行变得廉价：AI 时代的工作方式',
+  isPost: true,
+  isHome: false,
+  isHighlightShrink: false,
+  isToc: true,
+  postUpdate: '2026-12-25 17:32:48'
+}</script><noscript><style type="text/css">
+  #nav {
+    opacity: 1
+  }
+  .justified-gallery img {
+    opacity: 1
+  }
+
+  #recent-posts time,
+  #post-meta time {
+    display: inline !important
+  }
+</style></noscript><script>(win=>{
+    win.saveToLocal = {
+      set: function setWithExpiry(key, value, ttl) {
+        if (ttl === 0) return
+        const now = new Date()
+        const expiryDay = ttl * 86400000
+        const item = {
+          value: value,
+          expiry: now.getTime() + expiryDay,
+        }
+        localStorage.setItem(key, JSON.stringify(item))
+      },
+
+      get: function getWithExpiry(key) {
+        const itemStr = localStorage.getItem(key)
+
+        if (!itemStr) {
+          return undefined
+        }
+        const item = JSON.parse(itemStr)
+        const now = new Date()
+
+        if (now.getTime() > item.expiry) {
+          localStorage.removeItem(key)
+          return undefined
+        }
+        return item.value
+      }
+    }
+  
+    win.getScript = url => new Promise((resolve, reject) => {
+      const script = document.createElement('script')
+      script.src = url
+      script.async = true
+      script.onerror = reject
+      script.onload = script.onreadystatechange = function() {
+        const loadState = this.readyState
+        if (loadState && loadState !== 'loaded' && loadState !== 'complete') return
+        script.onload = script.onreadystatechange = null
+        resolve()
+      }
+      document.head.appendChild(script)
+    })
+  
+      win.activateDarkMode = function () {
+        document.documentElement.setAttribute('data-theme', 'dark')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
+        }
+      }
+      win.activateLightMode = function () {
+        document.documentElement.setAttribute('data-theme', 'light')
+        if (document.querySelector('meta[name="theme-color"]') !== null) {
+          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
+        }
+      }
+      const t = saveToLocal.get('theme')
+    
+          if (t === 'dark') activateDarkMode()
+          else if (t === 'light') activateLightMode()
+        
+      const asideStatus = saveToLocal.get('aside-status')
+      if (asideStatus !== undefined) {
+        if (asideStatus === 'hide') {
+          document.documentElement.classList.add('hide-aside')
+        } else {
+          document.documentElement.classList.remove('hide-aside')
+        }
+      }
+    
+    const fontSizeVal = saveToLocal.get('global-font-size')
+    if (fontSizeVal !== undefined) {
+      document.documentElement.style.setProperty('--global-font-size', fontSizeVal + 'px')
+    }
+    })(window)</script><meta name="generator" content="Hexo 5.4.0"></head><body><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="author-avatar"><img class="avatar-img" src="/img/avatar.jpeg" onerror="onerror=null;src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data"><div class="data-item is-center"><div class="data-item-link"><a href="/archives/"><div class="headline">文章</div><div class="length-num">56</div></a></div></div><div class="data-item is-center"><div class="data-item-link"><a href="/tags/"><div class="headline">标签</div><div class="length-num">80</div></a></div></div><div class="data-item is-center"><div class="data-item-link"><a href="/categories/"><div class="headline">分类</div><div class="length-num">22</div></a></div></div></div><hr/><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> 随心</span><i class="fas fa-chevron-down expand"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/movies/"><i class="fa-fw fas fa-video"></i><span> 电影</span></a></li><li><a class="site-page child" href="/gallery/"><i class="fa-fw fas fa-images"></i><span> 相册</span></a></li><li><a class="site-page child" href="/artitalk/"><i class="fa-fw fas fa-comments"></i><span> 说说</span></a></li></ul></div></div></div></div><div class="post" id="body-wrap"><header class="post-bg" id="page-header" style="background-image: url('/img/ai-work-banner.jpg')"><nav id="nav"><span id="blog_name"><a id="site-name" href="/">山水庄园</a></span><div id="menus"><div id="search-button"><a class="site-page social-icon search"><i class="fas fa-search fa-fw"></i><span> 搜索</span></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="javascript:void(0);"><i class="fa-fw fas fa-list"></i><span> 随心</span><i class="fas fa-chevron-down expand"></i></a><ul class="menus_item_child"><li><a class="site-page child" href="/movies/"><i class="fa-fw fas fa-video"></i><span> 电影</span></a></li><li><a class="site-page child" href="/gallery/"><i class="fa-fw fas fa-images"></i><span> 相册</span></a></li><li><a class="site-page child" href="/artitalk/"><i class="fa-fw fas fa-comments"></i><span> 说说</span></a></li></ul></div></div><div id="toggle-menu"><a class="site-page"><i class="fas fa-bars fa-fw"></i></a></div></div></nav><div id="post-info"><h1 class="post-title">当执行变得廉价：AI 时代的工作方式</h1><div id="post-meta"><div class="meta-firstline"><span class="post-meta-date"><i class="far fa-calendar-alt fa-fw post-meta-icon"></i><span class="post-meta-label">发表于</span><time class="post-meta-date-created" datetime="2026-12-25T09:32:48.000Z" title="发表于 2026-12-25 17:32:48">2026-12-25</time><span class="post-meta-separator">|</span><i class="fas fa-history fa-fw post-meta-icon"></i><span class="post-meta-label">更新于</span><time class="post-meta-date-updated" datetime="2026-12-25T09:32:48.000Z" title="更新于 2026-12-25 17:32:48">2026-12-25</time></span><span class="post-meta-categories"><span class="post-meta-separator">|</span><i class="fas fa-inbox fa-fw post-meta-icon"></i><a class="post-meta-categories" href="/categories/AI/">AI</a></span></div><div class="meta-secondline"><span class="post-meta-separator">|</span><span class="post-meta-pv-cv" id="" data-flag-title="当执行变得廉价：AI 时代的工作方式"><i class="far fa-eye fa-fw post-meta-icon"></i><span class="post-meta-label">阅读量:</span><span id="busuanzi_value_page_pv"></span></span><span class="post-meta-separator">|</span><span class="post-meta-commentcount"><i class="far fa-comments fa-fw post-meta-icon"></i><span class="post-meta-label">评论数:</span><a href="/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/#post-comment" itemprop="discussionUrl"><span class="valine-comment-count" data-xid="/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/" itemprop="commentCount"></span></a></span></div></div></div></header><main class="layout" id="content-inner"><div id="post"><article class="post-content" id="article-container"><p>最近一段时间，我一直在深度体验一类新的 AI 产品——以 Orca 为代表的 Bot 形态的 Agent。</p>
+<p>用了一段时间之后，我越来越强烈地感受到，AI 正在改变我们对工作的基本认知。</p>
+<p>过去一年，我们一直在讨论 AI 如何提高研发效率，如何让一个程序员完成过去几个人的工作。但今天，我觉得我们可能需要换一个角度来思考这个问题。</p>
+<blockquote>
+<p>如果有一天，你一天什么都不干，你负责的工作依然能够正常推进，甚至完成得比你亲自参与还要好，那么，你的价值究竟是什么？</p>
+</blockquote>
+<p>这是我最近一直在思考的问题，也是我最近和身边很多人反复讨论的一个话题。</p>
+<h2 id="一、我们可能还没有真正理解-Agent"><a href="#一、我们可能还没有真正理解-Agent" class="headerlink" title="一、我们可能还没有真正理解 Agent"></a>一、我们可能还没有真正理解 Agent</h2><p>从 VS Code 到 Cursor，再到 Codex，以及现在的 Orca，我几乎经历了 AI 编程工具发展的几个重要阶段。每一次工具形态的变化，都伴随着工作方式的变化。</p>
+<ul>
+<li><strong>VS Code 时代</strong>：我们需要自己写代码、调试、查资料，整个研发过程高度依赖个人的技术能力和经验。</li>
+<li><strong>Cursor 时代</strong>：AI 开始参与代码编写，我们可以通过自然语言描述需求，让 AI 帮助我们完成一部分工作。</li>
+<li><strong>Codex 时代</strong>：这类 Agent 产品出现之后，我们已经可以把一个相对完整的研发任务交给 AI，让它自己阅读代码、分析问题、制定方案、修改代码，甚至完成测试。</li>
+</ul>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/ai-work-01-evolution.jpg" alt="四代工具，四种工作方式：VS Code 时代你写代码，Cursor 时代你描述需求、AI 写，Codex 时代你派任务，Orca 时代你提问题" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 1：从 VS Code 到 Orca，四代工具、四种工作方式。</figcaption>
+</figure>
+
+<p>这个时候，很多人会觉得，AI 已经足够强大了。</p>
+<p>但我最近在使用 Orca 的过程中，突然意识到，即便到了 Codex 这个阶段，我们依然承担着大量本可以交给 AI 的工作。而且，我们自己可能都没有意识到这些工作的存在。</p>
+<h3 id="打开-Codex-之后，我们究竟在做些什么？"><a href="#打开-Codex-之后，我们究竟在做些什么？" class="headerlink" title="打开 Codex 之后，我们究竟在做些什么？"></a>打开 Codex 之后，我们究竟在做些什么？</h3><p>你可以回想一下，自己每天打开 Codex 之后，究竟在做些什么？</p>
+<ul>
+<li>判断一个需求涉及哪些项目，找到对应的代码仓库，开启会话，补充业务背景，告诉它其他项目之间的依赖关系；</li>
+<li>当一个需求涉及多个仓库时，在不同的会话之间传递信息；</li>
+<li>当某个任务执行到一半停下来时，回去看看它遇到了什么问题，补充一些信息，或者简单地告诉它一句“继续”；</li>
+<li>当同时处理多个任务时，记住每一个任务进行到了什么阶段，哪些已经完成了，哪些还需要跟进。</li>
+</ul>
+<p>这些事情看起来很自然，我们甚至已经习惯了这样的工作方式。</p>
+<p>但仔细想一想：</p>
+<blockquote>
+<p>这些工作究竟有多少需要你的专业能力？又有多少仅仅是因为目前使用的工具，需要一个人来承担这些工作？</p>
+</blockquote>
+<h2 id="二、Orca-真正让我兴奋的地方"><a href="#二、Orca-真正让我兴奋的地方" class="headerlink" title="二、Orca 真正让我兴奋的地方"></a>二、Orca 真正让我兴奋的地方</h2><p>我第一次深入使用 Orca 的时候，最让我兴奋的地方，是它让我终于可以站在一个更高的视角来管理自己的工作。</p>
+<p>过去，我需要进入一个项目，找到一个 Agent，告诉它我要做什么。现在，我可以直接告诉我的 Bot，我想解决一个什么问题。</p>
+<p>至于这个问题涉及哪些项目、哪些代码仓库、需要调用什么工具、使用什么模型、如何拆分任务、如何协调不同的 Agent，很多事情都可以由它自己完成。</p>
+<p>这背后有一个非常重要的变化：</p>
+<blockquote>
+<p>Agent 开始具备管理其他 Agent 的能力，也开始接管过去由人承担的大量组织和协调工作。</p>
+</blockquote>
+<h3 id="一个例子：给视频搜索加上横竖屏筛选"><a href="#一个例子：给视频搜索加上横竖屏筛选" class="headerlink" title="一个例子：给视频搜索加上横竖屏筛选"></a>一个例子：给视频搜索加上横竖屏筛选</h3><p>假设我现在要给一个产品增加视频横竖屏筛选功能。</p>
+<p>按照过去的工作方式，我可能需要先找到相关的前端项目、后端项目，了解数据库里面有没有对应的字段，爬虫有没有采集相关数据，历史数据是否完整，再分别安排不同的开发任务。如果这些项目涉及多个团队，我可能还需要协调不同的人。</p>
+<p>而现在，我希望自己只需要说一句话：</p>
+<blockquote>
+<p>我希望这个产品的视频搜索功能能够支持横屏、竖屏筛选，你帮我看看应该怎么做。</p>
+</blockquote>
+<p>一个理想的 Bot 应该已经知道我的产品有哪些，分别对应哪些代码仓库，数据从哪里来，项目之间是什么关系，服务器在哪里，以及过去有没有处理过类似的问题。它可以自己去调查、分析、制定方案，再根据我设定的规则决定什么时候需要我参与。</p>
+<p>如果我对它还没有建立足够的信任，完全可以要求它在执行任何任务之前，先把完整的思路、依据和可能存在的问题告诉我，等我确认之后再执行。随着我们之间不断磨合，它越来越了解我的业务、判断标准和工作习惯，我就可以逐步减少自己参与的环节。</p>
+<p>从这个角度来看，我甚至觉得，一个长期使用、持续积累经验的 Bot，某种程度上就是一个不断成长的企业知识库。而且，这个知识库拥有执行能力。</p>
+<h2 id="三、我们低估了管理上下文这件事的成本"><a href="#三、我们低估了管理上下文这件事的成本" class="headerlink" title="三、我们低估了管理上下文这件事的成本"></a>三、我们低估了管理上下文这件事的成本</h2><p>在使用 Orca 之前，我从来没有认真思考过，管理 AI 会话这件事情究竟消耗了我多少精力。</p>
+<p>假设你同时有十个任务需要处理。过去，你可能需要维护十个不同的会话，它们分散在不同的项目里面，各自拥有不同的上下文：</p>
+<ul>
+<li>其中一个任务需要补充业务信息，你要找到对应的会话；</li>
+<li>另一个任务执行完了，你要回去检查结果；</li>
+<li>还有一个任务出现了问题，你需要重新理解它之前做了什么，为什么会遇到这个问题。</li>
+</ul>
+<p>与此同时，你可能还在飞书上和同事沟通，在任务管理系统里面查看新的需求，在浏览器里面查阅资料。</p>
+<p>我们一直在关注大模型的上下文窗口够不够大，却很少有人关注另一个问题：</p>
+<blockquote>
+<p>人的大脑也是有上下文窗口的。</p>
+</blockquote>
+<p>当你频繁地在不同的任务之间切换时，你需要不断恢复自己的上下文。任务越多，信息越复杂，这件事情消耗的精力就越大。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/ai-work-02-context.jpg" alt="人的大脑也有上下文窗口：同时推进 10 个任务，就是十个会话、十份分散在不同项目里的上下文，切换会持续消耗精力" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 2：人的大脑，也有上下文窗口。</figcaption>
+</figure>
+
+<p>而 Bot 形态的产品，让我第一次感受到，这部分工作也可以被 AI 接管。</p>
+<p>我可以前一分钟和它讨论 A 产品的问题，下一分钟突然想到 B 产品的一件事情，直接插进去告诉它。随后，我又可以让它帮我查看飞书上的一条消息，或者跟进另外一个任务。</p>
+<p>我不需要刻意维护每一个会话的完整性。它可以自己判断：</p>
+<ul>
+<li>哪些事情有关联；</li>
+<li>哪些事情应该独立处理；</li>
+<li>哪些信息需要长期记住；</li>
+<li>哪些任务可以并行推进。</li>
+</ul>
+<p>当某一件事情真正需要我做决策的时候，它再把相关的背景、问题和建议整理好，交给我。</p>
+<p>这对于工作方式的改变是非常大的。过去，一个人能够同时推进多少事情，很大程度上受限于自己的时间、精力和注意力。未来，这个限制有可能被大幅度地突破。</p>
+<h2 id="四、我们究竟还需要亲自做多少事情？"><a href="#四、我们究竟还需要亲自做多少事情？" class="headerlink" title="四、我们究竟还需要亲自做多少事情？"></a>四、我们究竟还需要亲自做多少事情？</h2><p>最近我经常问自己，也问身边的同事一个问题：</p>
+<blockquote>
+<p>你有没有认真尝试过，把自己一天的工作全部交给 AI？</p>
+</blockquote>
+<p>很多时候，当我们讨论自动化的时候，大家的第一反应是，这个事情比较复杂，那个事情需要业务经验，还有一些事情必须由人来判断。我觉得这些问题当然都可以讨论，但我更希望大家能够把问题具体化。</p>
+<h3 id="把含糊的问题，变成具体的反问"><a href="#把含糊的问题，变成具体的反问" class="headerlink" title="把含糊的问题，变成具体的反问"></a>把含糊的问题，变成具体的反问</h3><ul>
+<li>如果 AI 不了解业务，是因为这个业务真的无法被理解，还是因为我们没有把相关的信息提供给它？</li>
+<li>如果 AI 无法完成跨项目的开发，是因为它没有这个能力，还是因为它不知道项目之间的关系？</li>
+<li>如果 AI 无法完成测试，是因为测试本身必须由人来执行，还是因为我们没有给它提供合适的测试环境、账号和工具？</li>
+<li>如果 AI 每次执行到某个环节都需要停下来等你确认，这个确认究竟有没有实际价值？</li>
+</ul>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/ai-work-03-questions.jpg" alt="把含糊的问题变成具体的反问：AI 不了解业务、做不了跨项目开发、测试必须由人来做、关键环节必须有人确认——这些是真正的限制，还是当前流程里的人工环节？" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 3：把含糊的问题，变成具体的反问。</figcaption>
+</figure>
+
+<p>很多时候，我们习惯性地把当前工作流程中存在的人工环节，理解成了必须由人完成的环节。但这两件事情之间，其实存在着很大的差距。</p>
+<h3 id="一个值得探索的极限"><a href="#一个值得探索的极限" class="headerlink" title="一个值得探索的极限"></a>一个值得探索的极限</h3><p>以我目前接触的研发工作为例，我个人甚至认为，通过合理地搭建 Bot、完善工具、提供必要的权限以及建立成熟的工作流程，未来完全可以尝试让 AI 接管 90% 甚至 95% 的日常执行工作。</p>
+<p>当然，这只是我目前的判断，还有很多事情需要通过实践去验证。涉及生产环境、敏感权限、重大业务决策的事情，也需要建立相应的安全边界和审核机制。但我认为，我们应该主动去探索这个极限究竟在哪里。</p>
+<p>我给自己提出了一个看起来有些极端的思考方式：</p>
+<blockquote>
+<p>假设你今天来到办公室，什么事情都不干，你负责的工作能不能正常完成？</p>
+<p>如果能够完成，说明你已经建立了一套非常有价值的自动化工作体系。</p>
+</blockquote>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/ai-work-04-limit.jpg" alt="一个值得探索的极限：日常执行工作的 90%–95% 未来可能由 AI 接管；前提是合理搭建 Bot、完善工具链、提供必要权限、成熟的工作流程；生产环境、敏感权限、重大业务决策需要守住边界" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 4：一个值得探索的极限——日常执行工作的 90%–95%。</figcaption>
+</figure>
+
+<p>至于你节省下来的时间用来做什么，那才是下一个更值得思考的问题。</p>
+<h2 id="五、当-AI-能够完成绝大多数工作，人的价值在哪里？"><a href="#五、当-AI-能够完成绝大多数工作，人的价值在哪里？" class="headerlink" title="五、当 AI 能够完成绝大多数工作，人的价值在哪里？"></a>五、当 AI 能够完成绝大多数工作，人的价值在哪里？</h2><p>这是我最近思考得最多，也是让我感到有些焦虑的一个问题。</p>
+<p>过去，我们评价一个研发人员，往往会关注他的技术能力、工作效率、解决问题的能力，以及他能够独立承担多复杂的项目。但是，随着 AI 能力不断提升，这些评价体系中的很多东西都在发生变化。</p>
+<p>一个工作经验只有一两年的程序员，借助一个足够强大的 AI 模型，可能就能够解决过去需要一个资深程序员才能解决的技术问题。那么，资深程序员过去积累的那些经验，还剩下多少不可替代的价值？</p>
+<h3 id="警惕对「决策」的过度乐观"><a href="#警惕对「决策」的过度乐观" class="headerlink" title="警惕对「决策」的过度乐观"></a>警惕对「决策」的过度乐观</h3><p>很多人会说，人可以做决策。但我觉得，我们也需要警惕自己对于“决策”这两个字的过度乐观。</p>
+<p>AI 给你提供了三个技术方案，你从里面选择了一个。这当然是一次决策。但：</p>
+<ul>
+<li>你为什么认为自己选择的方案一定比 AI 选择的更好？</li>
+<li>你有没有足够的知识、经验和判断力，能够证明你的参与提高了最终结果的质量？</li>
+</ul>
+<p>如果一个人只是习惯性地在每一个环节做一次确认，这种参与本身并不会自然地产生价值。</p>
+<blockquote>
+<p>决策能力是一种要求非常高的能力。它的价值最终需要通过结果来证明。</p>
+</blockquote>
+<h3 id="我们依然生活在真实世界里"><a href="#我们依然生活在真实世界里" class="headerlink" title="我们依然生活在真实世界里"></a>我们依然生活在真实世界里</h3><p>在我看来，人目前依然具有的一项重要优势，是我们每天都在真实的世界中生活。</p>
+<p>我们接触不同的人，了解不同的行业，观察竞争对手的变化，感受用户的真实需求，经历成功和失败，也会受到各种各样的信息和观点的影响。这些看似零散的信息，经过一年、两年、五年甚至更长时间的积累，逐渐形成了一个人的认知、审美、判断力以及对未来的理解。</p>
+<p>这些东西最终会影响我们如何判断一件事情值不值得做，应该往哪个方向做，以及什么时候应该果断放弃。我认为，这可能是未来很长一段时间里，人依然能够创造价值的重要来源。</p>
+<p>至于更远的未来，当 AI 连这些能力都具备的时候，人还剩下什么优势？</p>
+<p>坦率地说，我也不知道。</p>
+<h2 id="六、我们应该如何重新组织-AI-的工作？"><a href="#六、我们应该如何重新组织-AI-的工作？" class="headerlink" title="六、我们应该如何重新组织 AI 的工作？"></a>六、我们应该如何重新组织 AI 的工作？</h2><p>在使用 Orca 的过程中，我还在探索另外一个非常有意思的问题：</p>
+<blockquote>
+<p>我们究竟应该如何设计 Bot 的组织结构？</p>
+</blockquote>
+<p>按照我们过去管理团队的经验，很容易想到一种方式：</p>
+<ul>
+<li>搭建一个产品经理 Bot，负责理解需求、分析业务和制定方案；</li>
+<li>搭建一个研发 Bot，负责代码开发和问题修复；</li>
+<li>再搭建一个运维 Bot，负责部署、发布和线上问题处理；</li>
+<li>甚至还可以进一步划分前端、后端、测试等不同的角色。</li>
+</ul>
+<p>这种方式非常符合我们过去对于组织架构的理解。但最近我越来越怀疑，我们有没有必要把人类社会中形成的组织结构，原封不动地复制到 AI 身上。</p>
+<p>人类之所以需要分工，很大程度上是因为一个人的知识、时间和精力都是有限的。一个优秀的前端工程师未必擅长后端，一个优秀的研发人员也未必具备成熟的产品能力。</p>
+<p>但对于 AI 来说，这些限制正在逐渐发生变化。</p>
+<p>同一个 Bot 完全可以在处理前端任务时调用更擅长前端的模型，在处理复杂技术问题时调用推理能力更强的模型，在需要并行处理任务时创建多个独立的执行单元。它也可以同时拥有产品、研发、测试和运维相关的知识。</p>
+<p>那么，我们还需要按照人的岗位去划分 AI 吗？目前我还没有一个确定的答案。</p>
+<h3 id="按权限、边界与风险划分"><a href="#按权限、边界与风险划分" class="headerlink" title="按权限、边界与风险划分"></a>按权限、边界与风险划分</h3><p>相比按照岗位划分，我现在更倾向于探索按照权限、业务边界以及风险等级来划分 Bot 的可能性。</p>
+<p>比如，将高敏感权限独立管理，将需要严格审核的操作放在单独的执行环境中。至于其他大量日常工作，或许一个拥有完整业务上下文的 Bot，就已经能够承担非常多的职责。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/ai-work-05-bot-org.jpg" alt="Bot 组织方式对比：按岗位划分为产品经理 Bot、研发 Bot、运维 Bot；按权限、边界与风险划分为高敏感权限独立管理、需严格审核的操作放进单独执行环境、其余大量日常工作交给拥有完整业务上下文的 Bot" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 5：Bot 的组织方式——按岗位划分，还是按权限、边界与风险划分？</figcaption>
+</figure>
+
+<p>未来，一个公司的研发组织究竟会是什么样子，这件事情非常值得想象。</p>
+<h2 id="七、两个新的要求：重建自己的工作方式"><a href="#七、两个新的要求：重建自己的工作方式" class="headerlink" title="七、两个新的要求：重建自己的工作方式"></a>七、两个新的要求：重建自己的工作方式</h2><p>基于最近这些思考，我希望每一位研发同学都能够真正去搭建一个属于自己的 Bot——亲自使用它，持续培养它，给它提供必要的工具和信息，观察它能够接管多少自己的工作。</p>
+<p>在这个过程中，我尤其希望大家能够深入理解这些产品背后的设计理念。每当一个新的产品出现时，我都会习惯性地问自己几个问题：</p>
+<ul>
+<li>它究竟解决了什么问题？</li>
+<li>这个问题为什么过去一直存在？</li>
+<li>它的设计者是站在什么样的视角来重新理解这个问题的？</li>
+<li>它的出现，会让我们过去习以为常的哪些工作方式失去存在的必要？</li>
+</ul>
+<p>我觉得，理解这些东西，远比学会某一个具体功能更加重要。</p>
+<h3 id="重新思考工作考核"><a href="#重新思考工作考核" class="headerlink" title="重新思考工作考核"></a>重新思考工作考核</h3><p>与此同时，我也开始重新思考，如果未来还需要对研发人员进行工作考核，我目前最关心的只有两个问题：</p>
+<ol>
+<li>你的工作有多少已经通过自动化完成了？</li>
+<li>你对于自己负责的项目和业务，有什么新的想法？</li>
+</ol>
+<p>当 AI 可以持续不断地执行任务时，一个人一天完成了多少个需求、修复了多少个 Bug、提交了多少行代码，这些数字能够反映的个人价值将会越来越有限。</p>
+<p>我更希望看到一个人能够持续优化自己的工作体系，让越来越多的事情脱离自己的人工干预，依然能够高质量地完成；同时，他能够利用这些释放出来的时间，去了解用户、研究行业、体验产品、思考业务，发现那些过去没有时间发现的问题。</p>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>坦率地说，我对于 AI 时代整个行业的长期发展，并没有那么乐观。</p>
+<p>我认为未来 AI 有可能替代绝大多数目前由人承担的工作，甚至包括很多我们今天依然认为具有极高技术门槛的工作。至于半年之后、一年之后，这个世界会变成什么样子，我已经很难做出准确的判断。</p>
+<p>但我依然觉得，主动学习和探索这些新的技术、新的产品、新的工作方式，是一件非常有意义的事情。至少，我们应该亲自去经历这场变化，理解它究竟是如何发生的。</p>
+<p>从 VS Code 到 Cursor，从 Cursor 到 Codex，再从 Codex 到 Orca，每一次变化都在提醒我，很多我们曾经认为理所当然的工作方式，其实只是特定技术发展阶段下的产物。</p>
+<p>今天我们认为理所当然的事情，可能几个月之后就已经失去了存在的必要。</p>
+<p>所以，我越来越希望自己能够保持一种习惯。每当发现自己正在重复做一件事情的时候，都停下来问问自己：</p>
+<blockquote>
+<p>这件事情，为什么还需要我来做？</p>
+</blockquote>
+<p>而当越来越多的事情都不再需要自己亲自完成的时候，再认真回答另外一个问题：</p>
+<blockquote>
+<p>如果执行已经变得足够廉价，我究竟能够创造什么样的价值？</p>
+</blockquote>
+<p>我想，这可能是 AI 时代，每一个知识工作者都需要重新回答的问题。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/ai-work-06-ending.jpg" alt="两个需要反复问自己的问题：这件事情，为什么还需要我来做？如果执行已经变得足够廉价，我究竟能够创造什么样的价值？" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 6：两个需要反复问自己的问题。</figcaption>
+</figure>
+</article><div class="post-copyright"><div class="post-copyright__author"><span class="post-copyright-meta">文章作者: </span><span class="post-copyright-info"><a href="mailto:undefined">Rigel</a></span></div><div class="post-copyright__type"><span class="post-copyright-meta">文章链接: </span><span class="post-copyright-info"><a href="http://www.lym5460.com/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/">http://www.lym5460.com/post/当执行变得廉价/</a></span></div><div class="post-copyright__notice"><span class="post-copyright-meta">版权声明: </span><span class="post-copyright-info">本博客所有文章除特别声明外，均采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a> 许可协议。转载请注明来自 <a href="http://www.lym5460.com" target="_blank">山水庄园</a>！</span></div></div><div class="tag_share"><div class="post-meta__tag-list"><a class="post-meta__tags" href="/tags/AI/">AI</a><a class="post-meta__tags" href="/tags/Agent/">Agent</a><a class="post-meta__tags" href="/tags/%E5%B7%A5%E4%BD%9C%E6%96%B9%E5%BC%8F/">工作方式</a><a class="post-meta__tags" href="/tags/%E6%80%9D%E8%80%83/">思考</a></div><div class="post_share"><div class="social-share" data-image="/img/ai-work-cover.jpg" data-sites="facebook,twitter,wechat,weibo,qq"></div><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/social-share.js/dist/css/share.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/social-share.js/dist/js/social-share.min.js" defer></script></div></div><nav class="pagination-post" id="pagination"><div class="next-post pull-full"><a href="/post/Concurrency/"><img class="next-cover" src="/img/cover2.jpg" onerror="onerror=null;src='/img/404.jpg'" alt="cover of next post"><div class="pagination-info"><div class="label">下一篇</div><div class="next_info">Concurrency</div></div></a></div></nav><hr/><div id="post-comment"><div class="comment-head"><div class="comment-headline"><i class="fas fa-comments fa-fw"></i><span> 评论</span></div></div><div class="comment-wrap"><div><div class="vcomment" id="vcomment"></div></div></div></div></div><div class="aside-content" id="aside-content"><div class="card-widget card-info"><div class="card-info-avatar is-center"><img class="avatar-img" src="/img/avatar.jpeg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/><div class="author-info__name">Rigel</div><div class="author-info__description">千里之行始于足下</div></div><div class="card-info-data"><div class="card-info-data-item is-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">56</div></a></div><div class="card-info-data-item is-center"><a href="/tags/"><div class="headline">标签</div><div class="length-num">80</div></a></div><div class="card-info-data-item is-center"><a href="/categories/"><div class="headline">分类</div><div class="length-num">22</div></a></div></div><a class="button--animated" id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/Galaxy-Rigel"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons is-center"><a class="social-icon" href="https://github.com/Galaxy-Rigel" target="_blank" title="Github"><i class="fab fa-github"></i></a><a class="social-icon" href="mailto:822616692@qq.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a></div></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn card-announcement-animation"></i><span>公告</span></div><div class="announcement_content">感谢访问本站，若喜欢请收藏^_^</div></div><div class="sticky_layout"><div class="card-widget" id="card-toc"><div class="item-headline"><i class="fas fa-stream"></i><span>目录</span></div><div class="toc-content"><ol class="toc"><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E6%88%91%E4%BB%AC%E5%8F%AF%E8%83%BD%E8%BF%98%E6%B2%A1%E6%9C%89%E7%9C%9F%E6%AD%A3%E7%90%86%E8%A7%A3-Agent"><span class="toc-number">1.</span> <span class="toc-text">一、我们可能还没有真正理解 Agent</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%89%93%E5%BC%80-Codex-%E4%B9%8B%E5%90%8E%EF%BC%8C%E6%88%91%E4%BB%AC%E7%A9%B6%E7%AB%9F%E5%9C%A8%E5%81%9A%E4%BA%9B%E4%BB%80%E4%B9%88%EF%BC%9F"><span class="toc-number">1.1.</span> <span class="toc-text">打开 Codex 之后，我们究竟在做些什么？</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%8C%E3%80%81Orca-%E7%9C%9F%E6%AD%A3%E8%AE%A9%E6%88%91%E5%85%B4%E5%A5%8B%E7%9A%84%E5%9C%B0%E6%96%B9"><span class="toc-number">2.</span> <span class="toc-text">二、Orca 真正让我兴奋的地方</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E4%B8%AA%E4%BE%8B%E5%AD%90%EF%BC%9A%E7%BB%99%E8%A7%86%E9%A2%91%E6%90%9C%E7%B4%A2%E5%8A%A0%E4%B8%8A%E6%A8%AA%E7%AB%96%E5%B1%8F%E7%AD%9B%E9%80%89"><span class="toc-number">2.1.</span> <span class="toc-text">一个例子：给视频搜索加上横竖屏筛选</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%88%91%E4%BB%AC%E4%BD%8E%E4%BC%B0%E4%BA%86%E7%AE%A1%E7%90%86%E4%B8%8A%E4%B8%8B%E6%96%87%E8%BF%99%E4%BB%B6%E4%BA%8B%E7%9A%84%E6%88%90%E6%9C%AC"><span class="toc-number">3.</span> <span class="toc-text">三、我们低估了管理上下文这件事的成本</span></a></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E6%88%91%E4%BB%AC%E7%A9%B6%E7%AB%9F%E8%BF%98%E9%9C%80%E8%A6%81%E4%BA%B2%E8%87%AA%E5%81%9A%E5%A4%9A%E5%B0%91%E4%BA%8B%E6%83%85%EF%BC%9F"><span class="toc-number">4.</span> <span class="toc-text">四、我们究竟还需要亲自做多少事情？</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8A%8A%E5%90%AB%E7%B3%8A%E7%9A%84%E9%97%AE%E9%A2%98%EF%BC%8C%E5%8F%98%E6%88%90%E5%85%B7%E4%BD%93%E7%9A%84%E5%8F%8D%E9%97%AE"><span class="toc-number">4.1.</span> <span class="toc-text">把含糊的问题，变成具体的反问</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E4%B8%80%E4%B8%AA%E5%80%BC%E5%BE%97%E6%8E%A2%E7%B4%A2%E7%9A%84%E6%9E%81%E9%99%90"><span class="toc-number">4.2.</span> <span class="toc-text">一个值得探索的极限</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E5%BD%93-AI-%E8%83%BD%E5%A4%9F%E5%AE%8C%E6%88%90%E7%BB%9D%E5%A4%A7%E5%A4%9A%E6%95%B0%E5%B7%A5%E4%BD%9C%EF%BC%8C%E4%BA%BA%E7%9A%84%E4%BB%B7%E5%80%BC%E5%9C%A8%E5%93%AA%E9%87%8C%EF%BC%9F"><span class="toc-number">5.</span> <span class="toc-text">五、当 AI 能够完成绝大多数工作，人的价值在哪里？</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E8%AD%A6%E6%83%95%E5%AF%B9%E3%80%8C%E5%86%B3%E7%AD%96%E3%80%8D%E7%9A%84%E8%BF%87%E5%BA%A6%E4%B9%90%E8%A7%82"><span class="toc-number">5.1.</span> <span class="toc-text">警惕对「决策」的过度乐观</span></a></li><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%88%91%E4%BB%AC%E4%BE%9D%E7%84%B6%E7%94%9F%E6%B4%BB%E5%9C%A8%E7%9C%9F%E5%AE%9E%E4%B8%96%E7%95%8C%E9%87%8C"><span class="toc-number">5.2.</span> <span class="toc-text">我们依然生活在真实世界里</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E6%88%91%E4%BB%AC%E5%BA%94%E8%AF%A5%E5%A6%82%E4%BD%95%E9%87%8D%E6%96%B0%E7%BB%84%E7%BB%87-AI-%E7%9A%84%E5%B7%A5%E4%BD%9C%EF%BC%9F"><span class="toc-number">6.</span> <span class="toc-text">六、我们应该如何重新组织 AI 的工作？</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E6%8C%89%E6%9D%83%E9%99%90%E3%80%81%E8%BE%B9%E7%95%8C%E4%B8%8E%E9%A3%8E%E9%99%A9%E5%88%92%E5%88%86"><span class="toc-number">6.1.</span> <span class="toc-text">按权限、边界与风险划分</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E4%B8%A4%E4%B8%AA%E6%96%B0%E7%9A%84%E8%A6%81%E6%B1%82%EF%BC%9A%E9%87%8D%E5%BB%BA%E8%87%AA%E5%B7%B1%E7%9A%84%E5%B7%A5%E4%BD%9C%E6%96%B9%E5%BC%8F"><span class="toc-number">7.</span> <span class="toc-text">七、两个新的要求：重建自己的工作方式</span></a><ol class="toc-child"><li class="toc-item toc-level-3"><a class="toc-link" href="#%E9%87%8D%E6%96%B0%E6%80%9D%E8%80%83%E5%B7%A5%E4%BD%9C%E8%80%83%E6%A0%B8"><span class="toc-number">7.1.</span> <span class="toc-text">重新思考工作考核</span></a></li></ol></li><li class="toc-item toc-level-2"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E"><span class="toc-number">8.</span> <span class="toc-text">写在最后</span></a></li></ol></div></div><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/" title="当执行变得廉价：AI 时代的工作方式"><img src="/img/ai-work-cover.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="当执行变得廉价：AI 时代的工作方式"/></a><div class="content"><a class="title" href="/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/" title="当执行变得廉价：AI 时代的工作方式">当执行变得廉价：AI 时代的工作方式</a><time datetime="2026-12-25T09:32:48.000Z" title="发表于 2026-12-25 17:32:48">2026-12-25</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/post/Concurrency/" title="Concurrency"><img src="/img/cover2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Concurrency"/></a><div class="content"><a class="title" href="/post/Concurrency/" title="Concurrency">Concurrency</a><time datetime="2024-09-30T02:41:26.000Z" title="发表于 2024-09-30 10:41:26">2024-09-30</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/post/%E5%88%86%E4%BA%AB%E9%97%AE%E9%A2%98/" title="Twitter(X)分享问题"><img src="/img/cover9.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Twitter(X)分享问题"/></a><div class="content"><a class="title" href="/post/%E5%88%86%E4%BA%AB%E9%97%AE%E9%A2%98/" title="Twitter(X)分享问题">Twitter(X)分享问题</a><time datetime="2024-08-12T10:14:05.000Z" title="发表于 2024-08-12 18:14:05">2024-08-12</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/post/%E7%AB%9E%E6%80%81%E9%97%AE%E9%A2%98/" title="竞态问题"><img src="/img/cover7.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="竞态问题"/></a><div class="content"><a class="title" href="/post/%E7%AB%9E%E6%80%81%E9%97%AE%E9%A2%98/" title="竞态问题">竞态问题</a><time datetime="2024-07-09T13:12:06.000Z" title="发表于 2024-07-09 21:12:06">2024-07-09</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/post/%E6%B5%85%E8%B0%88EXPO/" title="浅谈EXPO"><img src="/img/cover11.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="浅谈EXPO"/></a><div class="content"><a class="title" href="/post/%E6%B5%85%E8%B0%88EXPO/" title="浅谈EXPO">浅谈EXPO</a><time datetime="2024-06-19T06:01:15.000Z" title="发表于 2024-06-19 14:01:15">2024-06-19</time></div></div></div></div></div></div></main><footer id="footer" style="background-image: url('/img/ai-work-banner.jpg')"><div id="footer-wrap"><div class="copyright">&copy;2020 - 2026 By Rigel</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly</a></div><div class="footer_custom_text">欢迎来到山水庄园，请喝茶 o(*￣︶￣*)o</div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="readmode" type="button" title="阅读模式"><i class="fas fa-book-open"></i></button><button id="font-plus" type="button" title="放大字体"><i class="fas fa-plus"></i></button><button id="font-minus" type="button" title="缩小字体"><i class="fas fa-minus"></i></button><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="浅色和深色模式转换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside_config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button class="close" id="mobile-toc-button" type="button" title="目录"><i class="fas fa-list-ul"></i></button><a id="to_comment" href="#post-comment" title="直达评论"><i class="fas fa-comments"></i></a><button id="go-up" type="button" title="回到顶部"><i class="fas fa-arrow-up"></i></button></div></div><div id="local-search"><div class="search-dialog"><div class="search-dialog__title" id="local-search-title">本地搜索</div><div id="local-input-panel"><div id="local-search-input"><div class="local-search-box"><input class="local-search-box--input" placeholder="搜索文章" type="text"/></div></div></div><hr/><div id="local-search-results"></div><span class="search-close-button"><i class="fas fa-times"></i></span></div><div id="search-mask"></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><script src="https://cdn.jsdelivr.net/npm/instant.page/instantpage.min.js" type="module"></script><script src="https://cdn.jsdelivr.net/npm/node-snackbar/dist/snackbar.min.js"></script><script src="/js/search/local-search.js"></script><div class="js-pjax"><script>if (document.getElementsByClassName('mermaid').length) {
+  if (window.mermaidJsLoad) mermaid.init()
+  else {
+    getScript('https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js').then(() => {
+      window.mermaidJsLoad = true
+      mermaid.initialize({
+        theme: 'default',
+      })
+      true && mermaid.init()
+    })
+  }
+}</script><script>function loadValine () {
+  function initValine () {
+    const valine = new Valine(Object.assign({
+      el: '#vcomment',
+      appId: 'QAFuYWYPEMElYLYTf5P1tG8A-gzGzoHsz',
+      appKey: 'UBoQAeyYQhTWvEkggwYM7fsz',
+      placeholder: '记得留下你的昵称和邮箱，可以快速收到回復',
+      avatar: 'monsterid',
+      meta: 'nick,mail,link'.split(','),
+      pageSize: '10',
+      lang: 'zh-CN',
+      recordIP: false,
+      serverURLs: 'https://qafuywyp.lc-cn-n1-shared.com',
+      emojiCDN: '',
+      emojiMaps: "",
+      enableQQ: false,
+      path: window.location.pathname,
+      requiredFields: ["nick,mail"],
+      visitor: false
+    }, null))
+  }
+
+  if (typeof Valine === 'function') initValine() 
+  else getScript('https://cdn.jsdelivr.net/npm/valine/dist/Valine.min.js').then(initValine)
+}
+
+if ('Valine' === 'Valine' || !false) {
+  if (false) btf.loadComment(document.getElementById('vcomment'),loadValine)
+  else setTimeout(loadValine, 0)
+} else {
+  function loadOtherComment () {
+    loadValine()
+  }
+}</script></div><script src="https://cdn.jsdelivr.net/npm/blueimp-md5@2.17.0/js/md5.min.js"></script><script>window.addEventListener('load', () => {
+  const changeContent = (content) => {
+    if (content === '') return content
+
+    content = content.replace(/<img.*?src="(.*?)"?[^\>]+>/ig, '[图片]') // replace image link
+    content = content.replace(/<a[^>]+?href=["']?([^"']+)["']?[^>]*>([^<]+)<\/a>/gi, '[链接]') // replace url
+    content = content.replace(/<pre><code>.*?<\/pre>/gi, '[代码]') // replace code
+    content = content.replace(/<[^>]+>/g,"") // remove html tag
+
+    if (content.length > 150) {
+      content = content.substring(0,150) + '...'
+    }
+    return content
+  }
+
+  const getIcon = (icon, mail) => {
+    if (icon) return icon
+    let defaultIcon = '?d=monsterid'
+    let iconUrl = `https://gravatar.loli.net/avatar/${md5(mail.toLowerCase()) + defaultIcon}`
+    return iconUrl
+  }
+
+  const generateHtml = array => {
+    let result = ''
+
+    if (array.length) {
+      for (let i = 0; i < array.length; i++) {
+        result += '<div class=\'aside-list-item\'>'
+
+        if (true) {
+          const name = 'src'
+          result += `<a href='${array[i].url}' class='thumbnail'><img ${name}='${array[i].avatar}' alt='${array[i].nick}'></a>`
+        }
+
+        result += `<div class='content'>
+        <a class='comment' href='${array[i].url}'>${array[i].content}</a>
+        <div class='name'><span>${array[i].nick} / </span><time datetime="${array[i].date}">${btf.diffDate(array[i].date, true)}</time></div>
+        </div></div>`
+      }
+    } else {
+      result += '没有评论'
+    }
+
+    let $dom = document.querySelector('#card-newest-comments .aside-list')
+    $dom.innerHTML= result
+    window.lazyLoadInstance && window.lazyLoadInstance.update()
+    window.pjax && window.pjax.refresh($dom)
+  }
+
+  const getComment = () => {
+    const serverURL = 'https://qafuywyp.lc-cn-n1-shared.com'
+
+    var settings = {
+      "method": "GET",
+      "headers": {
+        "X-LC-Id": 'QAFuYWYPEMElYLYTf5P1tG8A-gzGzoHsz',
+        "X-LC-Key": 'UBoQAeyYQhTWvEkggwYM7fsz',
+        "Content-Type": "application/json"
+      },
+    }
+
+    fetch(`${serverURL}/1.1/classes/Comment?limit=6&order=-createdAt`,settings)
+      .then(response => response.json())
+      .then(data => {
+        const valineArray = data.results.map(function (e) {
+          return {
+            'avatar': getIcon(e.QQAvatar, e.mail),
+            'content': changeContent(e.comment),
+            'nick': e.nick,
+            'url': e.url + '#' + e.objectId,
+            'date': e.updatedAt,
+          }
+        })
+        saveToLocal.set('valine-newest-comments', JSON.stringify(valineArray), 10/(60*24))
+        generateHtml(valineArray)
+      }).catch(e => {
+        const $dom = document.querySelector('#card-newest-comments .aside-list')
+        $dom.innerHTML= "无法获取评论，请确认相关配置是否正确"
+      }) 
+  }
+
+  const newestCommentInit = () => {
+    if (document.querySelector('#card-newest-comments .aside-list')) {
+      const data = saveToLocal.get('valine-newest-comments')
+      if (data) {
+        generateHtml(JSON.parse(data))
+      } else {
+        getComment()
+      }
+    }
+  }
+
+  newestCommentInit()
+  document.addEventListener('pjax:complete', newestCommentInit)
+})</script><div class="aplayer no-destroy" data-id="159300" data-server="netease" data-type="artist" data-fixed="true" data-mini="true" data-listFolded="true" data-order="random" data-autoplay="true" data-lrctype="1" data-preload="auto"></div><script defer="defer" id="ribbon" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/canvas-ribbon.min.js" size="100" alpha="0.3" zIndex="-1" mobile="false" data-click="true"></script><script id="click-heart" src="https://cdn.jsdelivr.net/npm/butterfly-extsrc@1/dist/click-heart.min.js" async="async" mobile="false"></script><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.css" media="print" onload="this.media='all'"><script src="https://cdn.jsdelivr.net/npm/aplayer/dist/APlayer.min.js"></script><script src="https://cdn.jsdelivr.net/gh/metowolf/MetingJS@1.2/dist/Meting.min.js"></script><script src="https://cdn.jsdelivr.net/npm/pjax/pjax.min.js"></script><script>let pjaxSelectors = [
+  'title',
+  '#config-diff',
+  '#body-wrap',
+  '#rightside-config-hide',
+  '#rightside-config-show',
+  '.js-pjax'
+]
+
+if (false) {
+  pjaxSelectors.unshift('meta[property="og:image"]', 'meta[property="og:title"]', 'meta[property="og:url"]')
+}
+
+var pjax = new Pjax({
+  elements: 'a:not([target="_blank"])',
+  selectors: pjaxSelectors,
+  cacheBust: false,
+  analytics: false,
+  scrollRestoration: false
+})
+
+document.addEventListener('pjax:send', function () {
+
+  // removeEventListener toc scroll 
+  window.removeEventListener('scroll', window.tocScrollFn)
+
+  typeof preloader === 'object' && preloader.initLoading()
+  
+  if (window.aplayers) {
+    for (let i = 0; i < window.aplayers.length; i++) {
+      if (!window.aplayers[i].options.fixed) {
+        window.aplayers[i].destroy()
+      }
+    }
+  }
+
+  typeof typed === 'object' && typed.destroy()
+
+  //reset readmode
+  const $bodyClassList = document.body.classList
+  $bodyClassList.contains('read-mode') && $bodyClassList.remove('read-mode')
+
+})
+
+document.addEventListener('pjax:complete', function () {
+  window.refreshFn()
+
+  document.querySelectorAll('script[data-pjax]').forEach(item => {
+    const newScript = document.createElement('script')
+    const content = item.text || item.textContent || item.innerHTML || ""
+    Array.from(item.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value))
+    newScript.appendChild(document.createTextNode(content))
+    item.parentNode.replaceChild(newScript, item)
+  })
+
+  GLOBAL_CONFIG.islazyload && window.lazyLoadInstance.update()
+
+  typeof chatBtnFn === 'function' && chatBtnFn()
+  typeof panguInit === 'function' && panguInit()
+
+  // google analytics
+  typeof gtag === 'function' && gtag('config', '', {'page_path': window.location.pathname});
+
+  // baidu analytics
+  typeof _hmt === 'object' && _hmt.push(['_trackPageview',window.location.pathname]);
+
+  typeof loadMeting === 'function' && document.getElementsByClassName('aplayer').length && loadMeting()
+
+  // Analytics
+  if (false) {
+    MtaH5.pgv()
+  }
+
+  // prismjs
+  typeof Prism === 'object' && Prism.highlightAll()
+
+  typeof preloader === 'object' && preloader.endLoading()
+})
+
+document.addEventListener('pjax:error', (e) => {
+  if (e.request.status === 404) {
+    pjax.loadUrl('/404.html')
+  }
+})</script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
