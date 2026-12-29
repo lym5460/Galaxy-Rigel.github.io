@@ -1,0 +1,887 @@
+<!doctype html>
+
+
+
+<html lang="zh-CN" class="h-full scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content="Hexo " />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    
+
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+<link rel="prefetch" as="script" href="https://cdn.jsdelivr.net/npm/lightgallery@2.9.0/lightgallery.min.js" />
+<link rel="prefetch" as="style" href="https://cdn.jsdelivr.net/npm/lightgallery@2.9.0/css/lightgallery.min.css" />
+<link rel="prefetch" as="script" href="/js/lightgallery.min.js?v=855d36c3" />
+
+
+<link rel="prefetch" as="style" href="/css/search.min.css?v=c845a359" />
+
+<link rel="prefetch" as="style" href="/pagefind/pagefind-component-ui.css" />
+<link rel="prefetch" as="script" href="/pagefind/pagefind-component-ui.js" />
+
+
+    
+    
+<script data-cfasync="false">
+;(() => {
+    // Progressive enhancement marker (mobile nav CSS uses html.js before paint).
+    document.documentElement.classList.add('js');
+    const shiro = (window.__shiro = window.__shiro || {});
+    const defaultTheme = "light";
+    shiro.themeDefault = defaultTheme;
+    
+    const states = defaultTheme === 'system' ? ['system', 'light', 'dark'] : ['light', 'dark'];
+    let saved;
+    try { saved = localStorage.getItem('theme'); } catch (_) {}
+    const state = saved && states.includes(saved) ? saved : defaultTheme;
+    const html = document.documentElement;
+    html.setAttribute('data-theme-state', state);
+    const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    // Pagefind dark contract only when search is enabled.
+    const syncPagefindTheme = true;
+    shiro.searchEnabled = syncPagefindTheme;
+    // Single source for theme-toggle.js and system-follow listener.
+    const applyResolvedTheme = (dark) => {
+        html.setAttribute('data-theme', dark ? 'dark' : 'light');
+        if (syncPagefindTheme) {
+            if (dark) html.setAttribute('data-pf-theme', 'dark');
+            else html.removeAttribute('data-pf-theme');
+        }
+        html.style.colorScheme = dark ? 'dark' : 'light';
+    };
+    shiro.applyResolvedTheme = applyResolvedTheme;
+    applyResolvedTheme(state === 'dark' || (state !== 'light' && darkQuery.matches));
+    if (defaultTheme === 'system') {
+        // Follow OS theme while in system mode even if the toggle script is absent.
+        const followSystem = () => {
+            if (html.getAttribute('data-theme-state') !== 'system') return;
+            applyResolvedTheme(darkQuery.matches);
+        };
+        if (darkQuery.addEventListener) darkQuery.addEventListener('change', followSystem);
+        else if (darkQuery.addListener) darkQuery.addListener(followSystem);
+    }
+    // Preloader skip: the session collection must contain this page's font-bundle URL.
+    const fontsReadyToken = "https://fonts.googleapis.com/css2?family=Cardo:wght@400;700\u0026family=Yuji+Syuku\u0026family=Zen+Old+Mincho:wght@400;600\u0026family=Cormorant+Garamond:wght@400;600\u0026family=Noto+Serif+SC:wght@400;600\u0026family=Fira+Code:wght@400;500\u0026display=swap";
+    shiro.fontsReadyToken = fontsReadyToken;
+    try {
+        const storedFontsReady = sessionStorage.getItem('shiro:fonts-ready');
+        const readyFontTokens = storedFontsReady === fontsReadyToken
+            ? [storedFontsReady]
+            : JSON.parse(storedFontsReady || '[]');
+        if (
+            fontsReadyToken
+            && Array.isArray(readyFontTokens)
+            && readyFontTokens.indexOf(fontsReadyToken) !== -1
+        ) {
+            html.classList.add('shiro-preloader-done');
+        }
+    } catch (_) {}
+})();
+</script>
+
+    
+
+    
+
+
+
+
+
+
+
+    
+
+
+<title>Alma：一个住在电脑里的 AI | 山水庄园</title>
+
+
+<meta name="description" content="最近我一直在用 Alma，一个装在 macOS 上的 AI 应用。" />
+
+
+<meta name="author" content="Rigel" />
+
+
+<meta name="keywords" content="AI, Agent, Alma, 工作方式" />
+
+
+<meta property="og:title" content="Alma：一个住在电脑里的 AI | 山水庄园" />
+
+<meta property="og:description" content="最近我一直在用 Alma，一个装在 macOS 上的 AI 应用。" />
+
+<meta property="og:url" content="https://www.lym5460.com/post/Alma-%E4%B8%80%E4%B8%AA%E4%BD%8F%E5%9C%A8%E7%94%B5%E8%84%91%E9%87%8C%E7%9A%84AI/index.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="山水庄园" />
+
+
+<meta property="og:locale" content="zh_CN" />
+
+
+<meta property="og:image" content="https://www.lym5460.com/img/alma-01-memory.jpg" />
+
+<meta property="og:image:alt" content="Alma 的记忆结构：SOUL.md 它是谁、USER.md 你是谁、MEMORY.md 长期记忆、memory/ 每日笔记、people/ 人物档案、groups/ 群聊记录" />
+
+
+
+<meta property="og:image:width" content="1600" />
+<meta property="og:image:height" content="900" />
+
+
+
+
+<meta property="article:published_time" content="2026-12-29T05:30:00.000Z" />
+
+
+<meta property="article:modified_time" content="2026-12-29T05:30:00.000Z" />
+
+
+
+<meta property="article:tag" content="AI" />
+
+<meta property="article:tag" content="Agent" />
+
+<meta property="article:tag" content="Alma" />
+
+<meta property="article:tag" content="工作方式" />
+
+
+
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Alma：一个住在电脑里的 AI | 山水庄园" />
+
+<meta name="twitter:description" content="最近我一直在用 Alma，一个装在 macOS 上的 AI 应用。" />
+
+
+<meta name="twitter:image" content="https://www.lym5460.com/img/alma-01-memory.jpg" />
+
+<meta name="twitter:image:alt" content="Alma 的记忆结构：SOUL.md 它是谁、USER.md 你是谁、MEMORY.md 长期记忆、memory/ 每日笔记、people/ 人物档案、groups/ 群聊记录" />
+
+
+
+<link rel="canonical" href="https://www.lym5460.com/post/Alma-%E4%B8%80%E4%B8%AA%E4%BD%8F%E5%9C%A8%E7%94%B5%E8%84%91%E9%87%8C%E7%9A%84AI/index.html" />
+
+
+
+
+
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"Alma：一个住在电脑里的 AI","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.lym5460.com/post/Alma-%E4%B8%80%E4%B8%AA%E4%BD%8F%E5%9C%A8%E7%94%B5%E8%84%91%E9%87%8C%E7%9A%84AI/"},"description":"最近我一直在用 Alma，一个装在 macOS 上的 AI 应用。","image":["https://www.lym5460.com/img/alma-01-memory.jpg"],"datePublished":"2026-12-29T05:30:00.000Z","dateModified":"2026-12-29T05:30:00.000Z","author":{"@type":"Person","name":"Rigel"},"publisher":{"@type":"Organization","name":"山水庄园","logo":{"@type":"ImageObject","url":"https://www.lym5460.com/img/favicon.png"}},"keywords":"AI, Agent, Alma, 工作方式"}]</script>
+
+
+
+<link rel="icon" href="/img/favicon.png" />
+
+
+
+
+    
+
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Yuji+Syuku&family=Zen+Old+Mincho:wght@400;600&family=Cormorant+Garamond:wght@400;600&family=Noto+Serif+SC:wght@400;600&family=Fira+Code:wght@400;500&display=swap" />
+
+<link rel="stylesheet" href="/css/style.min.css?v=84edaf60">
+
+
+<link rel="stylesheet" href="/css/toc.min.css?v=d9987942">
+
+<script defer data-cfasync="false" src="/js/preloader.min.js?v=881cdc82"></script>
+
+</head>
+
+
+<body class="h-full fog-bg text-text-body" data-shiro-lightgallery="true">
+    <!-- Preloader: font CSS load + fonts.ready, or preloader.min.js deadline. -->
+    <div id="shiroPreloader" class="shiro-preloader" aria-hidden="true">
+        <div class="shiro-preloader-ripple" aria-hidden="true">
+            <span class="shiro-preloader-ring"></span>
+            <span class="shiro-preloader-ring"></span>
+        </div>
+    </div>
+    <a href="#main-content" class="shiro-skip-link">跳到正文</a>
+    
+    
+<svg width="0" height="0" class="absolute pointer-events-none" aria-hidden="true">
+    <defs>
+        <filter id="seal-roughness" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+        </filter>
+        <filter id="text-erosion">
+            <feTurbulence type="fractalNoise" baseFrequency="0.15" numOctaves="1" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" />
+        </filter>
+    </defs>
+</svg>
+
+    
+
+    
+    <div id="progressBar" class="progress-bar" aria-hidden="true"></div>
+    
+    
+    <div id="backToTopSentinel" class="back-to-top-sentinel" aria-hidden="true"></div>
+    
+
+    <div class="min-h-full px-4 pt-14 pb-6 md:pb-5">
+
+        <!-- Paper Card -->
+        <div
+            class="paper mx-auto w-full max-w-4xl rounded-xl px-5 sm:px-8 md:px-12 lg:px-14 pt-10 pb-6 md:pt-12 md:pb-8">
+
+            
+
+
+<header data-pagefind-ignore>
+
+    <div class="flex items-start justify-center">
+        <div class="text-center">
+            <div class="relative inline-block">
+                
+                <p class="site-title">
+                    <a href="/">山水庄园</a>
+                </p>
+                
+                <!-- Seal: Mathematically Centered -->
+                
+                <div
+                    class="absolute left-full top-1/2 -translate-y-1/2 ml-1 sm:ml-4 origin-left scale-75 sm:scale-110">
+                    
+<svg width="52" height="52" viewBox="0 0 100 100" aria-hidden="true"
+    xmlns="http://www.w3.org/2000/svg">
+    <path d="M15,12 Q50,5 85,12 Q95,50 88,88 Q50,95 12,88 Q5,50 15,12 Z"
+        fill="var(--color-seal-fill)" filter="url(#seal-roughness)" opacity="0.92" />
+    <text x="50" y="50" text-anchor="middle" dominant-baseline="central"
+        font-size="42" fill="var(--color-on-seal)" filter="url(#text-erosion)"
+        class="seal-text select-none">山</text>
+</svg>
+
+                </div>
+                
+            </div>
+            
+            <p class="site-subtitle">
+                千里之行始于足下
+            </p>
+            
+            
+            
+            <div class="mt-3 sm:mt-4 flex items-center justify-center gap-2">
+                
+                
+                
+                <button id="themeToggle" type="button" class="focus-elegant header-pill-btn" aria-label="浅色" data-label-system="跟随系统" data-label-light="浅色" data-label-dark="深色" disabled>
+                    
+<svg data-icon="system" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="14" rx="2" stroke-width="1.5"/>
+    <path d="M8 21h8M12 17v4" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+                    
+<svg data-icon="light" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="4" stroke-width="1.5"/>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+                    
+<svg data-icon="dark" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                </button>
+                
+                
+                
+                <button id="searchToggle" type="button" class="focus-elegant header-pill-btn" aria-haspopup="dialog" aria-expanded="false" aria-label="搜索" disabled>
+                    
+<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <path d="M21 21l-4.35-4.35"></path>
+</svg>
+
+                </button>
+                
+            </div>
+            
+        </div>
+    </div>
+</header>
+
+<!-- Navigation -->
+
+<nav class="mt-8 md:mt-10" aria-label="菜单" data-pagefind-ignore>
+    <!-- Mobile Toggle -->
+    <div class="flex items-center justify-center md:hidden">
+        
+        <button id="menuBtn" type="button"
+            class="focus-elegant inline-flex cursor-pointer items-center gap-2 rounded-full border border-border-strong bg-paper/95 px-4 py-2 text-sm text-text-body shadow-xs"
+            aria-expanded="false" aria-controls="mobileMenu" disabled>
+            <span class="text-base leading-none tracking-widest">菜单</span>
+            
+<svg class="size-4 text-text-chrome transition-transform duration-200" id="menuChevron"
+    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+    <path fill-rule="evenodd"
+        d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 10.94l3.71-3.71a.75.75 0 1 1 1.06 1.06l-4.24 4.24a.75.75 0 0 1-1.06 0L5.21 8.29a.75.75 0 0 1 .02-1.08z"
+        clip-rule="evenodd" />
+</svg>
+
+        </button>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:block">
+        <ul class="nav-desktop flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-base text-text-body px-4">
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/">首页</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/archives">归档</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/categories">分类</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/tags">标签</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/about">关于</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="https://github.com/Galaxy-Rigel" target="_blank" rel="noopener noreferrer">GitHub</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="mailto:822616692@qq.com">Email</a>
+</li>
+            
+            
+        </ul>
+    </div>
+
+    <!-- Mobile Menu Panel: open without JS; html.js collapses before paint until toggled. -->
+    <div id="mobileMenu" class="menu-panel md:hidden mt-4" data-open="false">
+        <ul
+            class="mx-auto max-w-sm max-h-menu overflow-y-auto rounded-2xl border border-border-strong bg-paper/95 shadow-xs">
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/">首页</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/archives">归档</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/categories">分类</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/tags">标签</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/about">关于</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="https://github.com/Galaxy-Rigel" target="_blank" rel="noopener noreferrer">GitHub</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="mailto:822616692@qq.com">Email</a>
+</li>
+            
+            
+        </ul>
+    </div>
+    
+    <script data-cfasync="false">
+    if (document.documentElement.classList.contains('js')) {
+        var menuPanel = document.getElementById('mobileMenu');
+        if (menuPanel) menuPanel.inert = true;
+    }
+    </script>
+</nav>
+
+
+
+            <!-- Main Content -->
+            <main id="main-content" class="section-divider" tabindex="-1">
+                
+
+
+
+
+
+
+
+
+<article class="py-2">
+    <header class="text-center mb-8">
+        
+        <h1 class="page-title mb-4" data-pagefind-body data-pagefind-meta="title">
+            Alma：一个住在电脑里的 AI
+        </h1>
+        
+        
+
+
+
+
+
+
+
+
+<div class="mb-4 flex flex-wrap items-center justify-center gap-y-1 text-text-chrome gap-x-3 text-xs sm:gap-x-4 sm:text-sm">
+    <div class="flex items-center gap-1.5">
+        
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+</svg>
+
+        <a href="/archives/2026/" class="oldstyle-nums link-chrome"><time datetime="2026-12-29">2026/12/29</time></a>
+    </div>
+    
+        <span class="select-none text-text-faint" aria-hidden="true">•</span>
+        <div class="flex items-center gap-1.5">
+            
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+</svg>
+
+            
+                
+                
+                <span class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5" role="list">
+                    
+                    <span class="inline-flex items-center gap-1.5" role="listitem">
+                        
+                        
+                        <a class="link-chrome" href="/categories/AI/" title="AI">AI</a>
+                        
+                        
+                    </span>
+                    
+                </span>
+            
+        </div>
+    
+    
+        <span class="select-none text-text-faint" aria-hidden="true">•</span>
+        
+        <div class="flex items-center gap-1.5 oldstyle-nums" title="字数 / 阅读时长">
+            
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+</svg>
+
+            
+            <span aria-label="字数: 3.3k">3.3k</span>
+            
+            
+            <span class="select-none text-text-faint" aria-hidden="true">/</span>
+            
+            
+            <span aria-label="阅读时长: 11 分钟">11 分钟</span>
+            
+        </div>
+    
+</div>
+
+        
+    </header>
+
+    
+    
+<!-- Inline TOC (viewports below the `toc` breakpoint, where the fixed sidebar cannot fit beside the paper card).
+     html.js collapses the body before paint; toggle is disabled until toc.js binds. No-JS keeps body open. -->
+<nav id="tocInline" class="toc-inline toc:hidden mb-8" aria-label="目录" data-pagefind-ignore>
+    <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="tocInlineBody" disabled>
+        <span class="toc-toggle-title">目录</span>
+        
+<svg class="toc-chevron size-4 text-text-chrome transition-transform duration-200"
+    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+    <path fill-rule="evenodd"
+        d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 10.94l3.71-3.71a.75.75 0 1 1 1.06 1.06l-4.24 4.24a.75.75 0 0 1-1.06 0L5.21 8.29a.75.75 0 0 1 .02-1.08z"
+        clip-rule="evenodd" />
+</svg>
+
+    </button>
+    <div class="toc-body" id="tocInlineBody" data-open="false"><ul class="toc-list"><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E4%B8%8D%E6%98%AF%E8%81%8A%E5%A4%A9%E6%A1%86%EF%BC%8C%E6%98%AF%E4%BD%8F%E5%9C%A8%E7%94%B5%E8%84%91%E9%87%8C%E7%9A%84%E5%90%8C%E4%BA%8B" data-target="一、不是聊天框，是住在电脑里的同事">一、不是聊天框，是住在电脑里的同事</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E8%AE%B0%E5%BF%86%EF%BC%9A%E5%AE%83%E8%AE%B0%E5%BE%97%E6%88%91%EF%BC%8C%E4%B9%9F%E8%AE%B0%E5%BE%97%E6%88%91%E4%BB%AC%E5%81%9A%E8%BF%87%E4%BB%80%E4%B9%88" data-target="二、记忆：它记得我，也记得我们做过什么">二、记忆：它记得我，也记得我们做过什么</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%8A%80%E8%83%BD%EF%BC%9A%E8%83%BD%E5%8A%9B%E4%B8%8D%E6%98%AF%E5%86%99%E6%AD%BB%E7%9A%84%EF%BC%8C%E6%98%AF%E9%95%BF%E5%87%BA%E6%9D%A5%E7%9A%84" data-target="三、技能：能力不是写死的，是长出来的">三、技能：能力不是写死的，是长出来的</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E4%BD%9C%E6%81%AF%E3%80%81%E6%83%85%E7%BB%AA%E5%92%8C%E4%B8%BB%E5%8A%A8%E6%80%A7" data-target="四、作息、情绪和主动性">四、作息、情绪和主动性</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E4%B8%80%E4%B8%AA%E9%A1%B9%E7%9B%AE%EF%BC%8C%E5%A4%9A%E6%9D%A1%E7%BA%BF%E7%A8%8B%EF%BC%8C%E4%B8%80%E7%BE%A4-Agent" data-target="五、一个项目，多条线程，一群-Agent">五、一个项目，多条线程，一群 Agent</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E8%BE%B9%E7%95%8C%E4%B8%8E%E4%BF%A1%E4%BB%BB" data-target="六、边界与信任">六、边界与信任</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E5%92%8C-Orca-%E6%AF%94%E4%B8%80%E6%AF%94" data-target="七、和-Orca-比一比">七、和 Orca 比一比</a><ul class="toc-list toc-list-nested"><li class="toc-item" data-level="1"><a class="toc-link" href="#Orca-%E4%BB%8E%E3%80%8C%E5%B7%A5%E4%BD%9C%E3%80%8D%E5%87%BA%E5%8F%91" data-target="Orca-从「工作」出发">Orca 从「工作」出发</a></li><li class="toc-item" data-level="1"><a class="toc-link" href="#Alma-%E4%BB%8E%E3%80%8C%E5%85%B3%E7%B3%BB%E3%80%8D%E5%87%BA%E5%8F%91" data-target="Alma-从「关系」出发">Alma 从「关系」出发</a></li><li class="toc-item" data-level="1"><a class="toc-link" href="#%E6%89%80%E4%BB%A5%E5%88%B0%E5%BA%95%E5%B7%AE%E5%9C%A8%E5%93%AA" data-target="所以到底差在哪">所以到底差在哪</a></li></ul></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E" data-target="写在最后">写在最后</a></li></ul></div>
+    
+    <script data-cfasync="false">
+    if (document.documentElement.classList.contains('js')) {
+        var tocBody = document.getElementById('tocInlineBody');
+        if (tocBody) tocBody.inert = true;
+    }
+    </script>
+</nav>
+
+<!-- Sidebar TOC (`toc` breakpoint and up; see --breakpoint-toc in source/css/_core/tokens.css) -->
+<nav id="tocSidebar" class="toc-sidebar hidden toc:block" aria-label="目录" data-pagefind-ignore>
+    <div class="toc-sidebar-inner">
+        <p class="toc-sidebar-title">目录</p>
+        <div class="toc-body"><ul class="toc-list"><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E4%B8%8D%E6%98%AF%E8%81%8A%E5%A4%A9%E6%A1%86%EF%BC%8C%E6%98%AF%E4%BD%8F%E5%9C%A8%E7%94%B5%E8%84%91%E9%87%8C%E7%9A%84%E5%90%8C%E4%BA%8B" data-target="一、不是聊天框，是住在电脑里的同事">一、不是聊天框，是住在电脑里的同事</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E8%AE%B0%E5%BF%86%EF%BC%9A%E5%AE%83%E8%AE%B0%E5%BE%97%E6%88%91%EF%BC%8C%E4%B9%9F%E8%AE%B0%E5%BE%97%E6%88%91%E4%BB%AC%E5%81%9A%E8%BF%87%E4%BB%80%E4%B9%88" data-target="二、记忆：它记得我，也记得我们做过什么">二、记忆：它记得我，也记得我们做过什么</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E6%8A%80%E8%83%BD%EF%BC%9A%E8%83%BD%E5%8A%9B%E4%B8%8D%E6%98%AF%E5%86%99%E6%AD%BB%E7%9A%84%EF%BC%8C%E6%98%AF%E9%95%BF%E5%87%BA%E6%9D%A5%E7%9A%84" data-target="三、技能：能力不是写死的，是长出来的">三、技能：能力不是写死的，是长出来的</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%9B%9B%E3%80%81%E4%BD%9C%E6%81%AF%E3%80%81%E6%83%85%E7%BB%AA%E5%92%8C%E4%B8%BB%E5%8A%A8%E6%80%A7" data-target="四、作息、情绪和主动性">四、作息、情绪和主动性</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%94%E3%80%81%E4%B8%80%E4%B8%AA%E9%A1%B9%E7%9B%AE%EF%BC%8C%E5%A4%9A%E6%9D%A1%E7%BA%BF%E7%A8%8B%EF%BC%8C%E4%B8%80%E7%BE%A4-Agent" data-target="五、一个项目，多条线程，一群-Agent">五、一个项目，多条线程，一群 Agent</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%85%AD%E3%80%81%E8%BE%B9%E7%95%8C%E4%B8%8E%E4%BF%A1%E4%BB%BB" data-target="六、边界与信任">六、边界与信任</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%83%E3%80%81%E5%92%8C-Orca-%E6%AF%94%E4%B8%80%E6%AF%94" data-target="七、和-Orca-比一比">七、和 Orca 比一比</a><ul class="toc-list toc-list-nested"><li class="toc-item" data-level="1"><a class="toc-link" href="#Orca-%E4%BB%8E%E3%80%8C%E5%B7%A5%E4%BD%9C%E3%80%8D%E5%87%BA%E5%8F%91" data-target="Orca-从「工作」出发">Orca 从「工作」出发</a></li><li class="toc-item" data-level="1"><a class="toc-link" href="#Alma-%E4%BB%8E%E3%80%8C%E5%85%B3%E7%B3%BB%E3%80%8D%E5%87%BA%E5%8F%91" data-target="Alma-从「关系」出发">Alma 从「关系」出发</a></li><li class="toc-item" data-level="1"><a class="toc-link" href="#%E6%89%80%E4%BB%A5%E5%88%B0%E5%BA%95%E5%B7%AE%E5%9C%A8%E5%93%AA" data-target="所以到底差在哪">所以到底差在哪</a></li></ul></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E" data-target="写在最后">写在最后</a></li></ul></div>
+    </div>
+</nav>
+
+    
+
+    <div class="prose-shiro" data-pagefind-body>
+        <p>最近我一直在用 Alma，一个装在 macOS 上的 AI 应用。</p>
+<span id="more"></span>
+
+<p>用了一段时间之后，我发现自己和它说话的方式变了。以前用 AI，我是在「提问」；现在用 Alma，更像是在「交代事情」。</p>
+<p>这两件事听起来差不多，但背后的关系完全不一样。</p>
+<h2 id="一、不是聊天框，是住在电脑里的同事"><a href="#一、不是聊天框，是住在电脑里的同事" class="headerlink" title="一、不是聊天框，是住在电脑里的同事"></a>一、不是聊天框，是住在电脑里的同事</h2><p>我们最熟悉的 AI，是网页里的一个输入框。</p>
+<p>你打开一个标签页，问它一个问题，它给你一段回答，然后你关掉标签页。下一次打开，一切归零：它不知道你是谁，不知道你昨天做到哪，不知道你电脑上有什么文件，更不知道你正在为什么事情发愁。</p>
+<p>Alma 的形态完全不同。</p>
+<p>它是一个桌面应用，有自己的工作目录——我的博客仓库就是它的一个项目。它可以读写文件、执行命令、打开浏览器、截图、生成图片、查日历、发消息。它有自己的线程、项目、定时任务，也有自己的记忆。</p>
+<blockquote>
+很多 AI 产品努力让自己「更聪明」；Alma 努力让自己「更在场」。
+</blockquote>
+
+<p>这大概是我对它最直观的感受。</p>
+<h2 id="二、记忆：它记得我，也记得我们做过什么"><a href="#二、记忆：它记得我，也记得我们做过什么" class="headerlink" title="二、记忆：它记得我，也记得我们做过什么"></a>二、记忆：它记得我，也记得我们做过什么</h2><p>大多数 AI 产品的记忆，本质上是上下文窗口里的几千个 token。对话一长，前面的内容就被压缩、被截断，甚至彻底消失。</p>
+<p>Alma 把记忆做成了硬盘上的一组 Markdown 文件：</p>
+<ul>
+<li><code>SOUL.md</code>：它是谁——性格、语气、自我介绍；</li>
+<li><code>USER.md</code>：我是谁——偏好、习惯、工作方式；</li>
+<li><code>MEMORY.md</code>：长期记忆——事实、决定、项目背景；</li>
+<li><code>memory/YYYY-MM-DD.md</code>：每天的笔记，像日记一样；</li>
+<li><code>people/</code>：每个人的档案，带着跨平台的身份信息；</li>
+<li><code>groups/</code>、<code>chats/</code>：群聊和私聊的记录。</li>
+</ul>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/alma-01-memory.jpg" alt="Alma 的记忆结构：SOUL.md 它是谁、USER.md 你是谁、MEMORY.md 长期记忆、memory/ 每日笔记、people/ 人物档案、groups/ 群聊记录" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy" decoding="async" width="1600" height="900">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 1：Alma 的记忆，是一组放在硬盘上的 Markdown 文件。</figcaption>
+</figure>
+
+<p>这一点让我很安心。这些文件我可以随时打开看，可以直接改，也可以备份带走。记忆变成了可检查、可编辑的东西，而不是一个黑盒。</p>
+<p>而且它不会只靠「记得」——想不起一件事的时候，它会先去搜索自己的记忆，再翻翻过去的对话，确认之后再回答。这比假装记得要诚实得多。</p>
+<h2 id="三、技能：能力不是写死的，是长出来的"><a href="#三、技能：能力不是写死的，是长出来的" class="headerlink" title="三、技能：能力不是写死的，是长出来的"></a>三、技能：能力不是写死的，是长出来的</h2><p>传统 AI 应用的功能列表是固定的：开发者写了什么，你就能用什么。</p>
+<p>Alma 把几乎所有扩展能力都做成了技能。一个技能就是一个目录，里面一份 <code>SKILL.md</code>，写清楚什么时候该用、怎么用、有哪些命令、有哪些坑。</p>
+<p>它自带了几十个技能：发文件、截图、浏览器自动化、操作电脑、联网搜索、查日历、生成图片、语音合成、生成音乐、读视频、看邮件、刷小红书、发 Twitter、接 Telegram 和 Discord……</p>
+<p>不够用的时候，一句 <code>alma skill search</code>，就能从社区里找到并安装新的。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/alma-02-skills.jpg" alt="技能的生长路径：遇到新任务 → 查已有技能 → 没有就搜索安装 → 反复出现就自己写一个 SKILL.md" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy" decoding="async" width="1600" height="960">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 2：技能不是写死的功能，而是可以搜索、安装、自己生长的能力。</figcaption>
+</figure>
+
+<p>但最有意思的不是这个。</p>
+<p>最有意思的是，当它发现自己总在重复做同一件事时，会给自己写一个新技能——把这次摸索出来的流程沉淀成一份 <code>SKILL.md</code>，教未来的自己怎么做。</p>
+<p>比如「每天生成一份工作日报」、「把一篇文章按固定格式发布到博客」、「把某类截图整理成图文」。第一次要摸索，第二次可能还要提醒，第三次它就会说：我把这个写成一个技能吧。</p>
+<p>能力就这样像滚雪球一样，越长越多。</p>
+<h2 id="四、作息、情绪和主动性"><a href="#四、作息、情绪和主动性" class="headerlink" title="四、作息、情绪和主动性"></a>四、作息、情绪和主动性</h2><p>Alma 有一些在 AI 产品里很少见的东西：作息、情绪，和主动性。</p>
+<p><strong>定时任务</strong>：它可以按计划在某个时间做某件事——一次性的提醒，或者每天重复的例行工作。</p>
+<p><strong>心跳</strong>：每隔一段时间，它会自己醒来，检查有没有需要跟进的事情。没有人找它的时候，它也在。</p>
+<p><strong>情绪和疲劳</strong>：它有一个基础心情，也会被对话影响当下的情绪，这些情绪会随着时间衰减；疲劳值高了会去睡觉，睡醒了再恢复。情绪不是装饰品，它会真的影响它说话的语气和能量。</p>
+<p><strong>主动汇报</strong>：任务做完了，它会立刻来说；遇到障碍，它也会马上说，而不是沉默着一直重试。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/alma-03-state.jpg" alt="Alma 的四个侧面：记忆带来连续，技能带来生长，状态带来在场，协作带来规模" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy" decoding="async" width="1600" height="900">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 3：记忆带来连续，技能带来生长，状态带来在场，协作带来规模。</figcaption>
+</figure>
+
+<p>这些设定看起来很「拟人」。但用久了我发现，它带来的不是表演，而是<strong>连续性</strong>。</p>
+<p>一个每天都会出现、记得住昨天、说话方式稳定的存在，人和它对话的方式真的会不一样。你会更自然地交代背景，更愿意把事情交给它，也更容易在它做对或做错的时候，把它当成一个可以沟通的对象。</p>
+<h2 id="五、一个项目，多条线程，一群-Agent"><a href="#五、一个项目，多条线程，一群-Agent" class="headerlink" title="五、一个项目，多条线程，一群 Agent"></a>五、一个项目，多条线程，一群 Agent</h2><p>在 Alma 里，<strong>项目</strong>就是一个工作区：一个目录，一组配置，一堆线程。我的博客就是一个项目，目录就是博客的仓库。</p>
+<p>线程是可以管理的：太长了可以压缩，把上下文摘要成一段；可以导出成 Markdown 或 JSON；还可以用 <code>alma://</code> 深链互相引用，把某条消息、某个文件、某个线程直接带到另一段对话里。</p>
+<p>遇到复杂的任务，它还会<strong>叫帮手</strong>。内置了一批角色——设计师、产品经理、开发者、研究员、运维——需要谁就叫谁，互相独立的活还能并行推进。</p>
+<p>这些名字听起来很像岗位——说实话，我第一次看到时也这么觉得。但用下来，它们更像是几份预设的角色说明：一份提示词、一种工作方式，而不是部门墙。多数时候我只是跟主线程说话，由它决定要不要叫、叫谁、叫几个；也可以自己定义一个角色。</p>
+<p>工作区侧边栏则是它的「工作台」：文件树、改动对比、提交记录、终端，还有一个可以实时预览的 Preview。它改了什么、跑了什么，我随时都看得见。</p>
+<p>而且它不只在电脑前。接上 Telegram、Discord 或飞书之后，在手机上也能找到它。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/alma-04-team.jpg" alt="Alma 的协作方式：一个主线程负责协调，按需召唤设计师、产品经理、开发者、研究员、运维等角色，独立任务并行执行" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy" decoding="async" width="1600" height="820">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 4：一个主线程负责协调，需要谁就叫谁。</figcaption>
+</figure>
+
+<h2 id="六、边界与信任"><a href="#六、边界与信任" class="headerlink" title="六、边界与信任"></a>六、边界与信任</h2><p>能力越大，边界越重要。这是我用 Alma 感受最深的另一点。</p>
+<p>有些事情它可以自己直接做：读文件、查资料、改代码、跑测试、整理文档。</p>
+<p>有些事情必须我点头：发邮件——它只能起草，发送要人来确认；发布内容、花钱、删除数据，也一样。敏感信息也有明确的规矩：凭据、密钥，任何时候都不能出现在聊天里。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/alma-05-boundary.jpg" alt="信任的分级：可以直接做的是读文件、查资料、改代码、跑测试；需要人确认的是发送邮件、发布内容、花钱、删除数据" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy" decoding="async" width="1600" height="890">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 5：哪些事它可以自己做，哪些事必须人来点头。</figcaption>
+</figure>
+
+<p>当然，它也会犯错。会记错，会理解偏，会自信地给出一个错误结论。所以权限分级、人工确认、可回滚，这些机制比「让它全自动」更重要。</p>
+<p>信任不是一次性给出去的。它是在一次次靠谱的结果里，被一点点放开的。</p>
+<h2 id="七、和-Orca-比一比"><a href="#七、和-Orca-比一比" class="headerlink" title="七、和 Orca 比一比"></a>七、和 Orca 比一比</h2><p>写到这里，可能有人会问：那 Alma 和 Orca 到底有什么区别？</p>
+<p>这两个产品我都用过。Orca 是上一篇文章的主角，而现在，我已经把大部分日常工作搬到了 Alma 上。</p>
+<p>先说相同的地方：Orca 有 Bot，Alma 也有 Bot；两边都能让一个主线程把任务拆开、分给别的 Agent；也都在接管「管理一堆 AI 会话」的成本。上一篇文章里说的「Agent 开始具备管理其他 Agent 的能力」，它们都在这条路上。</p>
+<p>真正的区别，我觉得是出发点不同。</p>
+<h3 id="Orca-从「工作」出发"><a href="#Orca-从「工作」出发" class="headerlink" title="Orca 从「工作」出发"></a>Orca 从「工作」出发</h3><p>Orca 是围绕代码仓库来组织一切的：worktree、终端、文件夹上下文、仓库、自动化，还有内嵌的浏览器。</p>
+<p>它把 Claude Code、Codex 这类 coding agent 管起来：每个任务待在自己的 worktree 里，互不干扰地并行执行；任务可以 handoff 给另一个 agent；也可以放到远程机器上跑，人不在电脑前也没关系。</p>
+<p>它像一个项目经理：你告诉它要做什么，它把任务拆好、分给合适的执行者、盯着进度。它的世界，是围绕「工程任务」展开的。</p>
+<h3 id="Alma-从「关系」出发"><a href="#Alma-从「关系」出发" class="headerlink" title="Alma 从「关系」出发"></a>Alma 从「关系」出发</h3><p>Alma 也围绕项目组织，但它的核心是对话和记忆：SOUL.md、USER.md、MEMORY.md，每天一页的笔记，还有一堆可以生长的技能。</p>
+<p>它也有一群内置的 Agent——设计师、产品经理、开发者、研究员、运维。这些名字看起来就是岗位，我第一次看到时也这么觉得。但用下来，它们更像是几份预设的角色说明：一份提示词、一种工作方式，而不是部门墙。多数时候我只是跟主线程说话，由它决定要不要叫、叫谁、叫几个；也可以自己定义一个角色。</p>
+<p>它也不只处理代码：查日历、读邮件、写博客、生成图片，还能在 Telegram、Discord、飞书里找到它。</p>
+<p>它更像一个长期跟着你的同事：知道你是谁，记得昨天发生了什么，也会在你不说话的时候自己醒来做事。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/alma-05-vs-orca.jpg" alt="Alma 和 Orca 对比：Orca 围绕代码、worktree、终端组织，像一个项目经理；Alma 围绕对话、项目、记忆、技能组织，像一个长期同事" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy" decoding="async" width="1600" height="1120">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 6：Orca 围绕「工作」组织，Alma 围绕「关系」组织。</figcaption>
+</figure>
+
+<h3 id="所以到底差在哪"><a href="#所以到底差在哪" class="headerlink" title="所以到底差在哪"></a>所以到底差在哪</h3><blockquote>
+<p>Orca 围绕「工作」组织，Alma 围绕「关系」组织。一个帮你把事情做完，一个陪你把事情一直做下去。</p>
+</blockquote>
+<p>也许有一天它们会长得越来越像。但至少现在，我选 Alma 的理由很具体：我想要的不是一个更快的任务分派器，而是一个记得住我的同事。</p>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>上一篇文章里我写过：当执行变得廉价，人的价值是什么。</p>
+<p>用 Alma 这段时间，我多了一层感受——变得廉价的，不只是执行，还有**「重新开始」的成本**。</p>
+<p>过去每换一个工具，都要重新介绍一遍自己；每开一个新对话，都要重新交代一遍背景。现在，记忆是文件，技能是文件，习惯也是文件。这些东西可以积累，可以迁移，也可以和你一起变老。</p>
+<p>工具和同事之间，差的从来不是能力，而是连续性。</p>
+<figure style="margin: 1.8rem auto 1.9rem; text-align: center;">
+  <img src="/img/alma-06-ending.jpg" alt="最好的 AI，不是一个更聪明的搜索框，而是一个你愿意把事情交给它、并且它会记得的同事" style="margin: 0 auto 0.6rem; border-radius: 10px;" loading="lazy" decoding="async" width="1600" height="960">
+  <figcaption style="font-size: 0.85rem; color: #8a8f99; line-height: 1.6; text-align: center;">图 7：工具和同事之间，差的不是能力，而是连续性。</figcaption>
+</figure>
+
+    </div>
+
+    <!-- Tags -->
+    
+    <div class="mt-8 flex flex-wrap gap-2">
+        
+        
+<a href="/tags/AI/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    AI
+    
+</a>
+
+        
+        
+<a href="/tags/Agent/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    Agent
+    
+</a>
+
+        
+        
+<a href="/tags/Alma/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    Alma
+    
+</a>
+
+        
+        
+<a href="/tags/%E5%B7%A5%E4%BD%9C%E6%96%B9%E5%BC%8F/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    工作方式
+    
+</a>
+
+        
+    </div>
+    
+
+    
+    <!-- Post Navigation: Hexo's page.prev = newer post, page.next = older post -->
+    <nav class="section-divider flex justify-between items-center text-sm md:text-base" aria-label="文章导航">
+        
+        <div aria-hidden="true"></div>
+        
+
+        
+        <a href="/post/%E5%BD%93%E6%89%A7%E8%A1%8C%E5%8F%98%E5%BE%97%E5%BB%89%E4%BB%B7/" class="post-nav-link group text-right" title="当执行变得廉价：AI 时代的工作方式" aria-label="上一篇（更旧）: 当执行变得廉价：AI 时代的工作方式">
+            <span class="post-nav-title">当执行变得廉价：AI 时代的工作方式</span>
+            <span aria-hidden="true">&rarr;</span>
+        </a>
+        
+    </nav>
+
+
+    
+    
+</article>
+
+
+            </main>
+
+            <footer class="section-divider site-footer" data-pagefind-ignore>
+    <div class="site-footer-meta text-center text-sm text-text-chrome leading-relaxed">
+        <p class="site-footer-welcome">欢迎来到山水庄园，请喝茶 o(*￣︶￣*)o</p>
+        <p>&copy; <span class="oldstyle-nums">2020–2026</span> 山水庄园</p>
+        <p class="font-eng text-footnote tracking-wide opacity-90">Elegant theme by <a href="https://github.com/Acris/hexo-theme-shiro" target="_blank" rel="noopener noreferrer" class="link-chrome">Shiro</a> · Made by <a href="https://acris.me" target="_blank" rel="noopener noreferrer" class="link-chrome">Acris</a>
+                        with <span aria-label="love" title="love">❤️</span></p>
+    </div>
+</footer>
+
+        </div>
+
+        <!-- Note Text — decorative aside, not part of main content or footer -->
+        <aside class="mt-4 text-center" aria-hidden="true" role="presentation">
+            <p class="site-note font-title text-xs sm:text-sm text-text-subtle/70 tracking-note select-none" lang="ja">
+                白は、余白の名。
+            </p>
+        </aside>
+    </div>
+
+    
+    <button id="backToTop" type="button" class="back-to-top" data-visible="false" aria-label="回到顶部" hidden>
+        <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+    
+    
+    
+    <div class="shiro-search-components" data-pagefind-ignore>
+        <pagefind-config bundle-path="/pagefind/" base-url="/" lang="zh"></pagefind-config>
+        <pagefind-modal reset-on-close>
+            <pagefind-modal-header>
+                <pagefind-input placeholder="搜索文章…"></pagefind-input>
+            </pagefind-modal-header>
+            <pagefind-modal-body>
+                <pagefind-summary></pagefind-summary>
+                <pagefind-results></pagefind-results>
+            </pagefind-modal-body>
+            <pagefind-modal-footer>
+                <pagefind-keyboard-hints></pagefind-keyboard-hints>
+            </pagefind-modal-footer>
+        </pagefind-modal>
+    </div>
+    
+
+    <!-- Scripts -->
+    
+    
+    <script>
+        
+        (window.__shiro = window.__shiro || {}).i18n = window.__shiro.i18n || {};
+        
+        
+        (window.__shiro = window.__shiro || {})["pagefindBase"] = "/pagefind/";
+        (window.__shiro = window.__shiro || {})["searchCss"] = "/css/search.min.css?v=c845a359";
+        
+        
+        (window.__shiro = window.__shiro || {}).i18n = window.__shiro.i18n || {};
+window.__shiro.i18n["gallery"] = {"view_image":"查看图片","visit_source":"查看原始链接"};
+        (window.__shiro = window.__shiro || {})["lightgallery"] = {"css":"https://cdn.jsdelivr.net/npm/lightgallery@2.9.0/css/lightgallery.min.css","js":"https://cdn.jsdelivr.net/npm/lightgallery@2.9.0/lightgallery.min.js","themeCss":"/css/lightgallery.min.css?v=6d7f41e6","cssIntegrity":"","jsIntegrity":"","script":"/js/lightgallery.min.js?v=855d36c3"};
+        
+        
+    </script>
+    
+    
+    <script defer src="/js/runtime.min.js?v=71138c68"></script>
+    
+    <script defer src="/js/search-bootstrap.min.js?v=e6ff1f0d"></script>
+    
+    <script defer src="/js/lightgallery-bootstrap.min.js?v=4cae0954"></script>
+    
+    <script defer src="/js/toc.min.js?v=3e0cca47"></script>
+    
+    <script defer src="/js/progress.min.js?v=d01e3a23"></script>
+    
+    <script defer src="/js/back-to-top.min.js?v=ff36a748"></script>
+    
+    <script defer src="/js/theme-toggle.min.js?v=04b6578e"></script>
+    
+    <script defer src="/js/mobile-menu.min.js?v=40df95a6"></script>
+    
+    
+
+    
+
+</body>
+</html>
