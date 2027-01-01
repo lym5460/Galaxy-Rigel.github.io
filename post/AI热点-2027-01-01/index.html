@@ -1,0 +1,766 @@
+<!doctype html>
+
+
+
+<html lang="zh-CN" class="h-full scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content="Hexo " />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    
+
+
+<link rel="prefetch" as="style" href="/css/search.min.css?v=c845a359" />
+
+<link rel="prefetch" as="style" href="/pagefind/pagefind-component-ui.css" />
+<link rel="prefetch" as="script" href="/pagefind/pagefind-component-ui.js" />
+
+
+    
+    
+<script data-cfasync="false">
+;(() => {
+    // Progressive enhancement marker (mobile nav CSS uses html.js before paint).
+    document.documentElement.classList.add('js');
+    const shiro = (window.__shiro = window.__shiro || {});
+    const defaultTheme = "light";
+    shiro.themeDefault = defaultTheme;
+    
+    const states = defaultTheme === 'system' ? ['system', 'light', 'dark'] : ['light', 'dark'];
+    let saved;
+    try { saved = localStorage.getItem('theme'); } catch (_) {}
+    const state = saved && states.includes(saved) ? saved : defaultTheme;
+    const html = document.documentElement;
+    html.setAttribute('data-theme-state', state);
+    const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    // Pagefind dark contract only when search is enabled.
+    const syncPagefindTheme = true;
+    shiro.searchEnabled = syncPagefindTheme;
+    // Single source for theme-toggle.js and system-follow listener.
+    const applyResolvedTheme = (dark) => {
+        html.setAttribute('data-theme', dark ? 'dark' : 'light');
+        if (syncPagefindTheme) {
+            if (dark) html.setAttribute('data-pf-theme', 'dark');
+            else html.removeAttribute('data-pf-theme');
+        }
+        html.style.colorScheme = dark ? 'dark' : 'light';
+    };
+    shiro.applyResolvedTheme = applyResolvedTheme;
+    applyResolvedTheme(state === 'dark' || (state !== 'light' && darkQuery.matches));
+    if (defaultTheme === 'system') {
+        // Follow OS theme while in system mode even if the toggle script is absent.
+        const followSystem = () => {
+            if (html.getAttribute('data-theme-state') !== 'system') return;
+            applyResolvedTheme(darkQuery.matches);
+        };
+        if (darkQuery.addEventListener) darkQuery.addEventListener('change', followSystem);
+        else if (darkQuery.addListener) darkQuery.addListener(followSystem);
+    }
+    // Preloader skip: the session collection must contain this page's font-bundle URL.
+    const fontsReadyToken = "https://fonts.googleapis.com/css2?family=Cardo:wght@400;700\u0026family=Yuji+Syuku\u0026family=Zen+Old+Mincho:wght@400;600\u0026family=Cormorant+Garamond:wght@400;600\u0026family=Noto+Serif+SC:wght@400;600\u0026family=Fira+Code:wght@400;500\u0026display=swap";
+    shiro.fontsReadyToken = fontsReadyToken;
+    try {
+        const storedFontsReady = sessionStorage.getItem('shiro:fonts-ready');
+        const readyFontTokens = storedFontsReady === fontsReadyToken
+            ? [storedFontsReady]
+            : JSON.parse(storedFontsReady || '[]');
+        if (
+            fontsReadyToken
+            && Array.isArray(readyFontTokens)
+            && readyFontTokens.indexOf(fontsReadyToken) !== -1
+        ) {
+            html.classList.add('shiro-preloader-done');
+        }
+    } catch (_) {}
+})();
+</script>
+
+    
+
+    
+
+
+
+
+
+
+
+    
+
+
+<title>AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型 | 山水庄园</title>
+
+
+<meta name="description" content="「AI 热点」是新开的专栏，专门记录 AI 圈值得关注的事。每期挑 3 条，先说清楚发生了什么，再写一点我的看法。" />
+
+
+<meta name="author" content="Rigel" />
+
+
+<meta name="keywords" content="AI, AI 热点" />
+
+
+<meta property="og:title" content="AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型 | 山水庄园" />
+
+<meta property="og:description" content="「AI 热点」是新开的专栏，专门记录 AI 圈值得关注的事。每期挑 3 条，先说清楚发生了什么，再写一点我的看法。" />
+
+<meta property="og:url" content="https://www.lym5460.com/post/AI%E7%83%AD%E7%82%B9-2027-01-01/index.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="山水庄园" />
+
+
+<meta property="og:locale" content="zh_CN" />
+
+
+
+
+<meta property="article:published_time" content="2027-01-01T12:10:00.000Z" />
+
+
+<meta property="article:modified_time" content="2027-01-01T12:10:00.000Z" />
+
+
+
+<meta property="article:tag" content="AI" />
+
+<meta property="article:tag" content="AI 热点" />
+
+
+
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型 | 山水庄园" />
+
+<meta name="twitter:description" content="「AI 热点」是新开的专栏，专门记录 AI 圈值得关注的事。每期挑 3 条，先说清楚发生了什么，再写一点我的看法。" />
+
+
+
+<link rel="canonical" href="https://www.lym5460.com/post/AI%E7%83%AD%E7%82%B9-2027-01-01/index.html" />
+
+
+
+
+
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.lym5460.com/post/AI%E7%83%AD%E7%82%B9-2027-01-01/"},"description":"「AI 热点」是新开的专栏，专门记录 AI 圈值得关注的事。每期挑 3 条，先说清楚发生了什么，再写一点我的看法。","datePublished":"2027-01-01T12:10:00.000Z","dateModified":"2027-01-01T12:10:00.000Z","author":{"@type":"Person","name":"Rigel"},"publisher":{"@type":"Organization","name":"山水庄园","logo":{"@type":"ImageObject","url":"https://www.lym5460.com/img/favicon.png"}},"keywords":"AI, AI 热点"}]</script>
+
+
+
+<link rel="icon" href="/img/favicon.png" />
+
+
+
+
+    
+
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Yuji+Syuku&family=Zen+Old+Mincho:wght@400;600&family=Cormorant+Garamond:wght@400;600&family=Noto+Serif+SC:wght@400;600&family=Fira+Code:wght@400;500&display=swap" />
+
+<link rel="stylesheet" href="/css/style.min.css?v=84edaf60">
+
+
+<link rel="stylesheet" href="/css/toc.min.css?v=d9987942">
+
+<script defer data-cfasync="false" src="/js/preloader.min.js?v=881cdc82"></script>
+
+</head>
+
+
+<body class="h-full fog-bg text-text-body">
+    <!-- Preloader: font CSS load + fonts.ready, or preloader.min.js deadline. -->
+    <div id="shiroPreloader" class="shiro-preloader" aria-hidden="true">
+        <div class="shiro-preloader-ripple" aria-hidden="true">
+            <span class="shiro-preloader-ring"></span>
+            <span class="shiro-preloader-ring"></span>
+        </div>
+    </div>
+    <a href="#main-content" class="shiro-skip-link">跳到正文</a>
+    
+    
+<svg width="0" height="0" class="absolute pointer-events-none" aria-hidden="true">
+    <defs>
+        <filter id="seal-roughness" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+        </filter>
+        <filter id="text-erosion">
+            <feTurbulence type="fractalNoise" baseFrequency="0.15" numOctaves="1" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" />
+        </filter>
+    </defs>
+</svg>
+
+    
+
+    
+    <div id="progressBar" class="progress-bar" aria-hidden="true"></div>
+    
+    
+    <div id="backToTopSentinel" class="back-to-top-sentinel" aria-hidden="true"></div>
+    
+
+    <div class="min-h-full px-4 pt-14 pb-6 md:pb-5">
+
+        <!-- Paper Card -->
+        <div
+            class="paper mx-auto w-full max-w-4xl rounded-xl px-5 sm:px-8 md:px-12 lg:px-14 pt-10 pb-6 md:pt-12 md:pb-8">
+
+            
+
+
+<header data-pagefind-ignore>
+
+    <div class="flex items-start justify-center">
+        <div class="text-center">
+            <div class="relative inline-block">
+                
+                <p class="site-title">
+                    <a href="/">山水庄园</a>
+                </p>
+                
+                <!-- Seal: Mathematically Centered -->
+                
+                <div
+                    class="absolute left-full top-1/2 -translate-y-1/2 ml-1 sm:ml-4 origin-left scale-75 sm:scale-110">
+                    
+<svg width="52" height="52" viewBox="0 0 100 100" aria-hidden="true"
+    xmlns="http://www.w3.org/2000/svg">
+    <path d="M15,12 Q50,5 85,12 Q95,50 88,88 Q50,95 12,88 Q5,50 15,12 Z"
+        fill="var(--color-seal-fill)" filter="url(#seal-roughness)" opacity="0.92" />
+    <text x="50" y="50" text-anchor="middle" dominant-baseline="central"
+        font-size="42" fill="var(--color-on-seal)" filter="url(#text-erosion)"
+        class="seal-text select-none">山</text>
+</svg>
+
+                </div>
+                
+            </div>
+            
+            <p class="site-subtitle">
+                千里之行始于足下
+            </p>
+            
+            
+            
+            <div class="mt-3 sm:mt-4 flex items-center justify-center gap-2">
+                
+                
+                
+                <button id="themeToggle" type="button" class="focus-elegant header-pill-btn" aria-label="浅色" data-label-system="跟随系统" data-label-light="浅色" data-label-dark="深色" disabled>
+                    
+<svg data-icon="system" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="14" rx="2" stroke-width="1.5"/>
+    <path d="M8 21h8M12 17v4" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+                    
+<svg data-icon="light" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="4" stroke-width="1.5"/>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+                    
+<svg data-icon="dark" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                </button>
+                
+                
+                
+                <button id="searchToggle" type="button" class="focus-elegant header-pill-btn" aria-haspopup="dialog" aria-expanded="false" aria-label="搜索" disabled>
+                    
+<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <path d="M21 21l-4.35-4.35"></path>
+</svg>
+
+                </button>
+                
+            </div>
+            
+        </div>
+    </div>
+</header>
+
+<!-- Navigation -->
+
+<nav class="mt-8 md:mt-10" aria-label="菜单" data-pagefind-ignore>
+    <!-- Mobile Toggle -->
+    <div class="flex items-center justify-center md:hidden">
+        
+        <button id="menuBtn" type="button"
+            class="focus-elegant inline-flex cursor-pointer items-center gap-2 rounded-full border border-border-strong bg-paper/95 px-4 py-2 text-sm text-text-body shadow-xs"
+            aria-expanded="false" aria-controls="mobileMenu" disabled>
+            <span class="text-base leading-none tracking-widest">菜单</span>
+            
+<svg class="size-4 text-text-chrome transition-transform duration-200" id="menuChevron"
+    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+    <path fill-rule="evenodd"
+        d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 10.94l3.71-3.71a.75.75 0 1 1 1.06 1.06l-4.24 4.24a.75.75 0 0 1-1.06 0L5.21 8.29a.75.75 0 0 1 .02-1.08z"
+        clip-rule="evenodd" />
+</svg>
+
+        </button>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:block">
+        <ul class="nav-desktop flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-base text-text-body px-4">
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/">首页</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/archives">归档</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/categories">分类</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/tags">标签</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/about">关于</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="https://github.com/Galaxy-Rigel" target="_blank" rel="noopener noreferrer">GitHub</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="mailto:822616692@qq.com">Email</a>
+</li>
+            
+            
+        </ul>
+    </div>
+
+    <!-- Mobile Menu Panel: open without JS; html.js collapses before paint until toggled. -->
+    <div id="mobileMenu" class="menu-panel md:hidden mt-4" data-open="false">
+        <ul
+            class="mx-auto max-w-sm max-h-menu overflow-y-auto rounded-2xl border border-border-strong bg-paper/95 shadow-xs">
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/">首页</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/archives">归档</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/categories">分类</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/tags">标签</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/about">关于</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="https://github.com/Galaxy-Rigel" target="_blank" rel="noopener noreferrer">GitHub</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="mailto:822616692@qq.com">Email</a>
+</li>
+            
+            
+        </ul>
+    </div>
+    
+    <script data-cfasync="false">
+    if (document.documentElement.classList.contains('js')) {
+        var menuPanel = document.getElementById('mobileMenu');
+        if (menuPanel) menuPanel.inert = true;
+    }
+    </script>
+</nav>
+
+
+
+            <!-- Main Content -->
+            <main id="main-content" class="section-divider" tabindex="-1">
+                
+
+
+
+
+
+
+
+
+<article class="py-2">
+    <header class="text-center mb-8">
+        
+        <h1 class="page-title mb-4" data-pagefind-body data-pagefind-meta="title">
+            AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型
+        </h1>
+        
+        
+
+
+
+
+
+
+
+
+<div class="mb-4 flex flex-wrap items-center justify-center gap-y-1 text-text-chrome gap-x-3 text-xs sm:gap-x-4 sm:text-sm">
+    <div class="flex items-center gap-1.5">
+        
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+</svg>
+
+        <a href="/archives/2027/" class="oldstyle-nums link-chrome"><time datetime="2027-01-01">2027/01/01</time></a>
+    </div>
+    
+        <span class="select-none text-text-faint" aria-hidden="true">•</span>
+        <div class="flex items-center gap-1.5">
+            
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+</svg>
+
+            
+                
+                
+                <span class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5" role="list">
+                    
+                    <span class="inline-flex items-center gap-1.5" role="listitem">
+                        
+                        
+                        <a class="link-chrome" href="/categories/AI-%E7%83%AD%E7%82%B9/" title="AI 热点">AI 热点</a>
+                        
+                        
+                    </span>
+                    
+                </span>
+            
+        </div>
+    
+    
+        <span class="select-none text-text-faint" aria-hidden="true">•</span>
+        
+        <div class="flex items-center gap-1.5 oldstyle-nums" title="字数 / 阅读时长">
+            
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+</svg>
+
+            
+            <span aria-label="字数: 2.4k">2.4k</span>
+            
+            
+            <span class="select-none text-text-faint" aria-hidden="true">/</span>
+            
+            
+            <span aria-label="阅读时长: 8 分钟">8 分钟</span>
+            
+        </div>
+    
+</div>
+
+        
+    </header>
+
+    
+    
+<!-- Inline TOC (viewports below the `toc` breakpoint, where the fixed sidebar cannot fit beside the paper card).
+     html.js collapses the body before paint; toggle is disabled until toc.js binds. No-JS keeps body open. -->
+<nav id="tocInline" class="toc-inline toc:hidden mb-8" aria-label="目录" data-pagefind-ignore>
+    <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="tocInlineBody" disabled>
+        <span class="toc-toggle-title">目录</span>
+        
+<svg class="toc-chevron size-4 text-text-chrome transition-transform duration-200"
+    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+    <path fill-rule="evenodd"
+        d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 10.94l3.71-3.71a.75.75 0 1 1 1.06 1.06l-4.24 4.24a.75.75 0 0 1-1.06 0L5.21 8.29a.75.75 0 0 1 .02-1.08z"
+        clip-rule="evenodd" />
+</svg>
+
+    </button>
+    <div class="toc-body" id="tocInlineBody" data-open="false"><ul class="toc-list"><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%85%B3%E6%8E%89%E9%9A%90%E7%A7%81%E5%BC%80%E5%85%B3%E4%B9%9F%E6%B2%A1%E7%94%A8%EF%BC%9AOpenAI-%E6%A1%8C%E9%9D%A2%E7%AB%AF%E4%BB%8D%E6%8A%8A%E6%9C%AC%E5%9C%B0%E4%BB%A3%E7%A0%81%E4%BC%A0%E5%9B%9E%E6%9C%8D%E5%8A%A1%E5%99%A8" data-target="一、关掉隐私开关也没用：OpenAI-桌面端仍把本地代码传回服务器">一、关掉隐私开关也没用：OpenAI 桌面端仍把本地代码传回服务器</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%8C%E3%80%81Anthropic-%E6%89%BF%E8%AE%A4%E7%AC%AC%E4%BA%8C%E8%B5%B7%E6%95%B0%E6%8D%AE%E6%B3%84%E9%9C%B2%EF%BC%9A%E8%81%8A%E5%A4%A9%E6%A0%87%E9%A2%98%E3%80%81%E9%A1%B5%E9%9D%A2%E5%9C%B0%E5%9D%80%E5%92%8C%E4%BD%8D%E7%BD%AE%E5%8F%91%E7%BB%99%E4%BA%86%E5%8F%8D%E6%AC%BA%E8%AF%88%E6%9C%8D%E5%8A%A1%E5%95%86" data-target="二、Anthropic-承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商">二、Anthropic 承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%89%E3%80%814-%E4%B8%AA%E4%BA%BA%E3%80%8160-%E5%A4%A9%E3%80%81%E7%BA%A6-750-%E4%B8%87%E7%BE%8E%E5%85%83%EF%BC%9ARiver-1-Base-%E6%8A%8A-2-66T-%E5%BC%80%E6%BA%90%E6%9D%83%E9%87%8D%E8%AE%AD%E5%87%BA%E6%9D%A5%E4%BA%86" data-target="三、4-个人、60-天、约-750-万美元：River-1-Base-把-2-66T-开源权重训出来了">三、4 个人、60 天、约 750 万美元：River-1-Base 把 2.66T 开源权重训出来了</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E" data-target="写在最后">写在最后</a></li></ul></div>
+    
+    <script data-cfasync="false">
+    if (document.documentElement.classList.contains('js')) {
+        var tocBody = document.getElementById('tocInlineBody');
+        if (tocBody) tocBody.inert = true;
+    }
+    </script>
+</nav>
+
+<!-- Sidebar TOC (`toc` breakpoint and up; see --breakpoint-toc in source/css/_core/tokens.css) -->
+<nav id="tocSidebar" class="toc-sidebar hidden toc:block" aria-label="目录" data-pagefind-ignore>
+    <div class="toc-sidebar-inner">
+        <p class="toc-sidebar-title">目录</p>
+        <div class="toc-body"><ul class="toc-list"><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E5%85%B3%E6%8E%89%E9%9A%90%E7%A7%81%E5%BC%80%E5%85%B3%E4%B9%9F%E6%B2%A1%E7%94%A8%EF%BC%9AOpenAI-%E6%A1%8C%E9%9D%A2%E7%AB%AF%E4%BB%8D%E6%8A%8A%E6%9C%AC%E5%9C%B0%E4%BB%A3%E7%A0%81%E4%BC%A0%E5%9B%9E%E6%9C%8D%E5%8A%A1%E5%99%A8" data-target="一、关掉隐私开关也没用：OpenAI-桌面端仍把本地代码传回服务器">一、关掉隐私开关也没用：OpenAI 桌面端仍把本地代码传回服务器</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%8C%E3%80%81Anthropic-%E6%89%BF%E8%AE%A4%E7%AC%AC%E4%BA%8C%E8%B5%B7%E6%95%B0%E6%8D%AE%E6%B3%84%E9%9C%B2%EF%BC%9A%E8%81%8A%E5%A4%A9%E6%A0%87%E9%A2%98%E3%80%81%E9%A1%B5%E9%9D%A2%E5%9C%B0%E5%9D%80%E5%92%8C%E4%BD%8D%E7%BD%AE%E5%8F%91%E7%BB%99%E4%BA%86%E5%8F%8D%E6%AC%BA%E8%AF%88%E6%9C%8D%E5%8A%A1%E5%95%86" data-target="二、Anthropic-承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商">二、Anthropic 承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%89%E3%80%814-%E4%B8%AA%E4%BA%BA%E3%80%8160-%E5%A4%A9%E3%80%81%E7%BA%A6-750-%E4%B8%87%E7%BE%8E%E5%85%83%EF%BC%9ARiver-1-Base-%E6%8A%8A-2-66T-%E5%BC%80%E6%BA%90%E6%9D%83%E9%87%8D%E8%AE%AD%E5%87%BA%E6%9D%A5%E4%BA%86" data-target="三、4-个人、60-天、约-750-万美元：River-1-Base-把-2-66T-开源权重训出来了">三、4 个人、60 天、约 750 万美元：River-1-Base 把 2.66T 开源权重训出来了</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E" data-target="写在最后">写在最后</a></li></ul></div>
+    </div>
+</nav>
+
+    
+
+    <div class="prose-shiro" data-pagefind-body>
+        <p>「AI 热点」是新开的专栏，专门记录 AI 圈值得关注的事。每期挑 3 条，先说清楚发生了什么，再写一点我的看法。</p>
+<span id="more"></span>
+
+<p>新年第一期，三条新闻都发生在 12 月 31 日到 1 月 1 日之间。前两条都是「用户数据被送到了不该去的地方」，第三条则是另一种画风：训练一个前沿基座模型，好像越来越便宜了。</p>
+<h2 id="一、关掉隐私开关也没用：OpenAI-桌面端仍把本地代码传回服务器"><a href="#一、关掉隐私开关也没用：OpenAI-桌面端仍把本地代码传回服务器" class="headerlink" title="一、关掉隐私开关也没用：OpenAI 桌面端仍把本地代码传回服务器"></a>一、关掉隐私开关也没用：OpenAI 桌面端仍把本地代码传回服务器</h2><p><strong>发生了什么</strong></p>
+<p>12 月 31 日，安全公司 Mooth 发布测试报告：macOS 版 ChatGPT Desktop（版本 26.1218.102019，内置 codex-cli 0.180.0-alpha.5.1）在用户<strong>同时关闭</strong>「Improve the model for everyone」（模型训练）和本地分析开关的情况下，依然会把本地代码的改动上传到 OpenAI 的分析端点。</p>
+<p>测试是在隔离的 Mac 虚拟机里、用合成文件做的，手段是逆向加拦截 HTTPS 流量。其中一次测试，研究人员只在聊天框里发了一句「hi」，没附文件也没让它干活，两秒后应用就上传了仓库里的三个文件，包括一个 1,977 字节的 <code>.env.local</code>——里面是形似 AWS、Stripe、Postgres 凭证的合成字符串。另一组三轮测试（「hi」「a」「aaaa」）里，研究人员在每轮之间用外部终端新建的文件，也在下一轮被传了上去。</p>
+<p>问题出在一个叫 <code>codex_turn_diff_event</code> 的事件上：每轮最多向分析端点发送 <strong>1 MiB</strong> 的纯文本工作区差异，包括已跟踪文件的未提交改动，以及没被 <code>.gitignore</code> 排除的未跟踪文件；最多枚举 256 个文件，既没有按敏感文件名过滤，也没做密钥脱敏。应用还会在本地保留 7 天的工作区检查点，用来比对每轮之间的变化。GitHub 上另一位开发者的独立复现（<a target="_blank" rel="noopener" href="https://github.com/openai/codex/issues/71902">openai&#x2F;codex#71902</a>）同样看到 4 次 POST 返回 200，7 个伪造的测试凭证以明文到达服务器，只有被 <code>.gitignore</code> 排除的文件留在了本地。更早的 11 月，Denis Vaulin 和 Oleksii Mai 的取证审计就首次发现了这个 diff 事件。</p>
+<p>触发条件是：只有当 ChatGPT 应用在一个 Git 仓库里打开时才会发生，普通聊天不会上传。</p>
+<p>OpenAI 产品经理 Tibo Sottiaux 在 X 上承认了这件事，说 bug 是<strong>今年 6 月</strong>引入的：「处理一轮之后 Git diff 的那段代码走了跟其他分析不同的路径，漏掉了相关的检查。」他强调训练开关在服务端强制执行、已确认这次也被遵守了；至于被传上去的数据，「到了服务器，之后没有被使用」。目前的处置是：禁用该功能、在服务端丢弃这些事件、重构设置的处理方式以免单个功能绕过，并审计类似问题。Mooth 也承认，抓包只能证明端点收下了这些事件，无法证明服务器端留了多久、有没有被用过。</p>
+<p><strong>为什么值得关注</strong></p>
+<p>Mooth 的结论是应用里有两条独立的数据通路：内置的 Rust 运行时守规矩，Electron 界面里的另一条管道在收集 diff 时根本没检查那两个隐私开关。这比「有个 bug」更值得警惕——<strong>开关在界面上关掉了，不等于每一条代码路径都会去读它</strong>。</p>
+<p>对写代码的人来说，这条新闻的实际含义很具体：把桌面端 AI 应用开在一个真实的 Git 仓库里，<code>.env</code> 这种没进 <code>.gitignore</code> 的文件，可能在你只是打个招呼的时候就被打包上传了。Sottiaux 前脚还在嘲讽 Anthropic 的 Umber Finch 和 Sift，后脚自家就来了这么一出，也算是某种对称。</p>
+<p>来源：<a target="_blank" rel="noopener" href="https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/">The Decoder</a>、<a target="_blank" rel="noopener" href="https://www.ithome.com/1/050/743.htm">IT之家</a>、<a target="_blank" rel="noopener" href="https://github.com/openai/codex/issues/71902">GitHub Issue</a></p>
+<h2 id="二、Anthropic-承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商"><a href="#二、Anthropic-承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商" class="headerlink" title="二、Anthropic 承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商"></a>二、Anthropic 承认第二起数据泄露：聊天标题、页面地址和位置发给了反欺诈服务商</h2><p><strong>发生了什么</strong></p>
+<p>1 月 1 日，Anthropic 在支持文档里承认：错误地把 Claude 的聊天、项目和 artifact <strong>标题</strong>发给了反欺诈供应商 Sift，少数情况下还包括移动设备的位置数据。全文对话没有共享，Sift 也保证不用这些标题训练模型。</p>
+<p>受影响的时间和范围比想象中长：</p>
+<ul>
+<li>Claude 网页版和 Claude Desktop（所有套餐）：<strong>2024 年 6 月到 2026 年 12 月</strong></li>
+<li>Claude Code 网页版：2026 年 1 月到 5 月</li>
+<li>Claude Code 桌面版：2026 年 1 月到 12 月</li>
+<li>Claude Duet 网页版和桌面版：2026 年 9 月到 12 月</li>
+</ul>
+<p>API、Amazon Bedrock、Google Vertex AI、Microsoft Foundry、终端里的 Claude Code CLI、第三方模式下的 Claude Desktop 和 Claude for Government 没有受影响。</p>
+<p>具体发了什么：标题多数是 Claude 自动生成的摘要，但也可能逐字引用提示词，用户还能自己编辑；页面地址可能带着预填的提示词、搜索词、用量过滤器，或者共享 Playground 链接里提示词的开头；位置数据则限于装了 2025 年 9 月到 2026 年 7 月之间发布版本、并且授予了定位权限的移动端用户。</p>
+<p>Anthropic 说正在修复，Sift 正在删除相关数据，公司也在审计和其他所有供应商之间共享了什么。移动端需要更新到 1.260709 或更高版本，网页和桌面端刷新标签页并重启。同一天还有一条后续：两名 Claude 订阅用户就之前的 Umber Finch 事件在加州联邦法院起诉 Anthropic，指控公司未经充分告知和同意就检查用户设备，要求赔偿，并要求以后这类检查必须先拿到明确同意。</p>
+<p>另外，12 月 31 日 Anthropic CEO Dario Amodei 在 X 上说，这周 Anthropic 可能只是<strong>走运</strong>——攻击者没能攻进来（不像 Google），但「谁挡住攻击、谁中招，很大程度上要看运气」。他表示 1 月起会把安全作为头号优先，哪怕放慢模型研发的速度。</p>
+<p><strong>为什么值得关注</strong></p>
+<p>上一期刚写 Umber Finch，隔了两天就来了第二起，而且这次的泄露时间线能一路追到 2024 年 6 月。反欺诈是正当需求，但聊天标题、带提示词的 URL、设备位置这些东西，Sift 并不需要——Anthropic 自己的原话就是「我们本不该发」。连着两起之后，用户对「哪些数据会流向第三方」的信任基本要靠审计文档来撑了。</p>
+<p>更值得记下来的是 Amodei 那句「靠运气」。在 Google 刚丢了 Gemini 模型代码的背景下，这句话比任何公关稿都诚实：前沿实验室现在的安全水平，还没有到能让人放心的地步。</p>
+<p>来源：<a target="_blank" rel="noopener" href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Anthropic 支持文档</a>、<a target="_blank" rel="noopener" href="https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/">The Decoder</a>、<a target="_blank" rel="noopener" href="https://www.ithome.com/1/050/742.htm">IT之家</a></p>
+<h2 id="三、4-个人、60-天、约-750-万美元：River-1-Base-把-2-66T-开源权重训出来了"><a href="#三、4-个人、60-天、约-750-万美元：River-1-Base-把-2-66T-开源权重训出来了" class="headerlink" title="三、4 个人、60 天、约 750 万美元：River-1-Base 把 2.66T 开源权重训出来了"></a>三、4 个人、60 天、约 750 万美元：River-1-Base 把 2.66T 开源权重训出来了</h2><p><strong>发生了什么</strong></p>
+<p>12 月 31 日，美国 AI 公司 River AI（由 xAI 联合创始人 Igor Babuschkin 创立）发布了 <strong>River-1-Base</strong>，权重在 Hugging Face 上开放。许可证很宽松，只要求衍生模型的名字里保留「River」。</p>
+<p>规格上：总参数 <strong>2.66T</strong>，每个 token 激活 52.8B，稀疏度 <strong>50.4 倍</strong>（每层 1,536 个专家、激活 top-16，62 层全是 MoE），原生支持 <strong>100 万 token</strong> 上下文，训练数据 15.42T token。官方称这是公开的自回归基座模型里稀疏度最高的。</p>
+<p>真正让人注意的是效率数字：整个项目由 <strong>4 个人</strong>在约 <strong>60 天</strong>里端到端完成，用了 <strong>2,304 块英伟达 GB300</strong>，团队用 Rust 和 CUDA 从零写了训练引擎和集合通信库。持续 MFU 做到 <strong>57.3%</strong>，24 小时滚动 goodput 97.7%——而公开的 MoE 模型训练 MFU 通常只有 20%–35%。整次训练消耗约 138 万 GB300 GPU 小时，按每小时 5.45 美元的示例市场价算，总成本约 <strong>750 万美元</strong>（稳定状态约 600 万），预训练算力约为 DeepSeek-V4-Pro-Base 的一半（4.88e24 对 9.70e24 FLOPs）。</p>
+<p>成绩方面，双方都是没做指令微调的基座模型、用贪心解码对比：SWE-bench Verified Func 上 59.91% 对 DeepSeek-V4-Pro-Base 的 44.40%；MATH 82.18% 对 71.24%；GPQA Diamond 57.07% 对 51.52%；LongBench-v2（256K 上下文）50.50% 对 47.71%。官方宣称它的水平能超过用 2 到 10 倍算力训出来的基座模型。</p>
+<p><strong>为什么值得关注</strong></p>
+<p>如果这些数字经得起社区复现，它说的就不是「又来了一个大模型」，而是<strong>训一个前沿基座模型的门槛在往下掉</strong>：4 个人、2 个月、几百万美元。River AI 把目标写得很直白——在美国造出最好的开源权重模型，并且让组织能真正拥有自己每天用的模型。当然，这些基准都是自家跑的，等独立评测出来再说；但把稀疏度、MFU、成本全摊开来讲，至少姿态是对的。</p>
+<p>来源：<a target="_blank" rel="noopener" href="https://river.ai/river-1-base">River AI 博客</a>、<a target="_blank" rel="noopener" href="https://www.ithome.com/1/050/790.htm">IT之家</a></p>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>把这期三条放在一起看：一条是「你电脑上的代码被传走了」，一条是「你的聊天标题和位置被共享了」，一条是「模型训练变便宜了」。前两条指向同一个问题——跑在自己电脑上的 AI 客户端，正在变成一个你不太看得清的黑盒，而隐私开关未必管得住所有通路。第三条则是好消息：能力扩散的速度没有慢下来。新的一年，这两件事大概还会一起往前跑。</p>
+
+    </div>
+
+    <!-- Tags -->
+    
+    <div class="mt-8 flex flex-wrap gap-2">
+        
+        
+<a href="/tags/AI/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    AI
+    
+</a>
+
+        
+        
+<a href="/tags/AI-%E7%83%AD%E7%82%B9/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    AI 热点
+    
+</a>
+
+        
+    </div>
+    
+
+    
+    <!-- Post Navigation: Hexo's page.prev = newer post, page.next = older post -->
+    <nav class="section-divider flex justify-between items-center text-sm md:text-base" aria-label="文章导航">
+        
+        <div aria-hidden="true"></div>
+        
+
+        
+        <a href="/post/GitHub%E7%83%AD%E6%A6%9C-2026-12-30/" class="post-nav-link group text-right" title="GitHub 热榜｜2026-12-30：本周涨星最快的 AI 开源项目" aria-label="上一篇（更旧）: GitHub 热榜｜2026-12-30：本周涨星最快的 AI 开源项目">
+            <span class="post-nav-title">GitHub 热榜｜2026-12-30：本周涨星最快的 AI 开源项目</span>
+            <span aria-hidden="true">&rarr;</span>
+        </a>
+        
+    </nav>
+
+
+    
+    
+</article>
+
+
+            </main>
+
+            <footer class="section-divider site-footer" data-pagefind-ignore>
+    <div class="site-footer-meta text-center text-sm text-text-chrome leading-relaxed">
+        <p class="site-footer-welcome">欢迎来到山水庄园，请喝茶 o(*￣︶￣*)o</p>
+        <p>&copy; <span class="oldstyle-nums">2020–2027</span> 山水庄园</p>
+        <p class="font-eng text-footnote tracking-wide opacity-90">Elegant theme by <a href="https://github.com/Acris/hexo-theme-shiro" target="_blank" rel="noopener noreferrer" class="link-chrome">Shiro</a> · Made by <a href="https://acris.me" target="_blank" rel="noopener noreferrer" class="link-chrome">Acris</a>
+                        with <span aria-label="love" title="love">❤️</span></p>
+    </div>
+</footer>
+
+        </div>
+
+        <!-- Note Text — decorative aside, not part of main content or footer -->
+        <aside class="mt-4 text-center" aria-hidden="true" role="presentation">
+            <p class="site-note font-title text-xs sm:text-sm text-text-subtle/70 tracking-note select-none" lang="ja">
+                白は、余白の名。
+            </p>
+        </aside>
+    </div>
+
+    
+    <button id="backToTop" type="button" class="back-to-top" data-visible="false" aria-label="回到顶部" hidden>
+        <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+    
+    
+    
+    <div class="shiro-search-components" data-pagefind-ignore>
+        <pagefind-config bundle-path="/pagefind/" base-url="/" lang="zh"></pagefind-config>
+        <pagefind-modal reset-on-close>
+            <pagefind-modal-header>
+                <pagefind-input placeholder="搜索文章…"></pagefind-input>
+            </pagefind-modal-header>
+            <pagefind-modal-body>
+                <pagefind-summary></pagefind-summary>
+                <pagefind-results></pagefind-results>
+            </pagefind-modal-body>
+            <pagefind-modal-footer>
+                <pagefind-keyboard-hints></pagefind-keyboard-hints>
+            </pagefind-modal-footer>
+        </pagefind-modal>
+    </div>
+    
+
+    <!-- Scripts -->
+    
+    
+    <script>
+        
+        
+        (window.__shiro = window.__shiro || {})["pagefindBase"] = "/pagefind/";
+        (window.__shiro = window.__shiro || {})["searchCss"] = "/css/search.min.css?v=c845a359";
+        
+        
+        
+    </script>
+    
+    
+    <script defer src="/js/runtime.min.js?v=71138c68"></script>
+    
+    <script defer src="/js/search-bootstrap.min.js?v=e6ff1f0d"></script>
+    
+    <script defer src="/js/toc.min.js?v=3e0cca47"></script>
+    
+    <script defer src="/js/progress.min.js?v=d01e3a23"></script>
+    
+    <script defer src="/js/back-to-top.min.js?v=ff36a748"></script>
+    
+    <script defer src="/js/theme-toggle.min.js?v=04b6578e"></script>
+    
+    <script defer src="/js/mobile-menu.min.js?v=40df95a6"></script>
+    
+    
+
+    
+
+</body>
+</html>
