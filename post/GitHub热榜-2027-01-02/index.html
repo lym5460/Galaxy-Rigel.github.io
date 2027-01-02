@@ -1,0 +1,796 @@
+<!doctype html>
+
+
+
+<html lang="zh-CN" class="h-full scroll-smooth">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content="Hexo " />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    
+
+
+<link rel="prefetch" as="style" href="/css/search.min.css?v=c845a359" />
+
+<link rel="prefetch" as="style" href="/pagefind/pagefind-component-ui.css" />
+<link rel="prefetch" as="script" href="/pagefind/pagefind-component-ui.js" />
+
+
+    
+    
+<script data-cfasync="false">
+;(() => {
+    // Progressive enhancement marker (mobile nav CSS uses html.js before paint).
+    document.documentElement.classList.add('js');
+    const shiro = (window.__shiro = window.__shiro || {});
+    const defaultTheme = "light";
+    shiro.themeDefault = defaultTheme;
+    
+    const states = defaultTheme === 'system' ? ['system', 'light', 'dark'] : ['light', 'dark'];
+    let saved;
+    try { saved = localStorage.getItem('theme'); } catch (_) {}
+    const state = saved && states.includes(saved) ? saved : defaultTheme;
+    const html = document.documentElement;
+    html.setAttribute('data-theme-state', state);
+    const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    // Pagefind dark contract only when search is enabled.
+    const syncPagefindTheme = true;
+    shiro.searchEnabled = syncPagefindTheme;
+    // Single source for theme-toggle.js and system-follow listener.
+    const applyResolvedTheme = (dark) => {
+        html.setAttribute('data-theme', dark ? 'dark' : 'light');
+        if (syncPagefindTheme) {
+            if (dark) html.setAttribute('data-pf-theme', 'dark');
+            else html.removeAttribute('data-pf-theme');
+        }
+        html.style.colorScheme = dark ? 'dark' : 'light';
+    };
+    shiro.applyResolvedTheme = applyResolvedTheme;
+    applyResolvedTheme(state === 'dark' || (state !== 'light' && darkQuery.matches));
+    if (defaultTheme === 'system') {
+        // Follow OS theme while in system mode even if the toggle script is absent.
+        const followSystem = () => {
+            if (html.getAttribute('data-theme-state') !== 'system') return;
+            applyResolvedTheme(darkQuery.matches);
+        };
+        if (darkQuery.addEventListener) darkQuery.addEventListener('change', followSystem);
+        else if (darkQuery.addListener) darkQuery.addListener(followSystem);
+    }
+    // Preloader skip: the session collection must contain this page's font-bundle URL.
+    const fontsReadyToken = "https://fonts.googleapis.com/css2?family=Cardo:wght@400;700\u0026family=Yuji+Syuku\u0026family=Zen+Old+Mincho:wght@400;600\u0026family=Cormorant+Garamond:wght@400;600\u0026family=Noto+Serif+SC:wght@400;600\u0026family=Fira+Code:wght@400;500\u0026display=swap";
+    shiro.fontsReadyToken = fontsReadyToken;
+    try {
+        const storedFontsReady = sessionStorage.getItem('shiro:fonts-ready');
+        const readyFontTokens = storedFontsReady === fontsReadyToken
+            ? [storedFontsReady]
+            : JSON.parse(storedFontsReady || '[]');
+        if (
+            fontsReadyToken
+            && Array.isArray(readyFontTokens)
+            && readyFontTokens.indexOf(fontsReadyToken) !== -1
+        ) {
+            html.classList.add('shiro-preloader-done');
+        }
+    } catch (_) {}
+})();
+</script>
+
+    
+
+    
+
+
+
+
+
+
+
+    
+
+
+<title>GitHub 热榜｜2027-01-02：Agent 周边的生意还在膨胀，头部 star 冲到 50 万 | 山水庄园</title>
+
+
+<meta name="description" content="「GitHub 热榜」是「山水庄园」收集 GitHub 上热门 AI 开源项目的专栏。数据来自 GitHub Trending 的日榜、周榜和月榜，另外参考了 GitHub 上 AI 主题里 star 最高的项目。所有 star 数字都是 2027 年 1 月 2 日页面上的快照。" />
+
+
+<meta name="author" content="Rigel" />
+
+
+<meta name="keywords" content="AI, GitHub, 开源" />
+
+
+<meta property="og:title" content="GitHub 热榜｜2027-01-02：Agent 周边的生意还在膨胀，头部 star 冲到 50 万 | 山水庄园" />
+
+<meta property="og:description" content="「GitHub 热榜」是「山水庄园」收集 GitHub 上热门 AI 开源项目的专栏。数据来自 GitHub Trending 的日榜、周榜和月榜，另外参考了 GitHub 上 AI 主题里 star 最高的项目。所有 star 数字都是 2027 年 1 月 2 日页面上的快照。" />
+
+<meta property="og:url" content="https://www.lym5460.com/post/GitHub%E7%83%AD%E6%A6%9C-2027-01-02/index.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="山水庄园" />
+
+
+<meta property="og:locale" content="zh_CN" />
+
+
+
+
+<meta property="article:published_time" content="2027-01-02T05:55:00.000Z" />
+
+
+<meta property="article:modified_time" content="2027-01-02T05:55:00.000Z" />
+
+
+
+<meta property="article:tag" content="AI" />
+
+<meta property="article:tag" content="GitHub" />
+
+<meta property="article:tag" content="开源" />
+
+
+
+
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="GitHub 热榜｜2027-01-02：Agent 周边的生意还在膨胀，头部 star 冲到 50 万 | 山水庄园" />
+
+<meta name="twitter:description" content="「GitHub 热榜」是「山水庄园」收集 GitHub 上热门 AI 开源项目的专栏。数据来自 GitHub Trending 的日榜、周榜和月榜，另外参考了 GitHub 上 AI 主题里 star 最高的项目。所有 star 数字都是 2027 年 1 月 2 日页面上的快照。" />
+
+
+
+<link rel="canonical" href="https://www.lym5460.com/post/GitHub%E7%83%AD%E6%A6%9C-2027-01-02/index.html" />
+
+
+
+
+
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"BlogPosting","headline":"GitHub 热榜｜2027-01-02：Agent 周边的生意还在膨胀，头部 star 冲到 50 万","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.lym5460.com/post/GitHub%E7%83%AD%E6%A6%9C-2027-01-02/"},"description":"「GitHub 热榜」是「山水庄园」收集 GitHub 上热门 AI 开源项目的专栏。数据来自 GitHub Trending 的日榜、周榜和月榜，另外参考了 GitHub 上 AI 主题里 star 最高的项目。所有 star 数字都是 2027 年 1 月 2 日页面上的快照。","datePublished":"2027-01-02T05:55:00.000Z","dateModified":"2027-01-02T05:55:00.000Z","author":{"@type":"Person","name":"Rigel"},"publisher":{"@type":"Organization","name":"山水庄园","logo":{"@type":"ImageObject","url":"https://www.lym5460.com/img/favicon.png"}},"keywords":"AI, GitHub, 开源"}]</script>
+
+
+
+<link rel="icon" href="/img/favicon.png" />
+
+
+
+
+    
+
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cardo:wght@400;700&family=Yuji+Syuku&family=Zen+Old+Mincho:wght@400;600&family=Cormorant+Garamond:wght@400;600&family=Noto+Serif+SC:wght@400;600&family=Fira+Code:wght@400;500&display=swap" />
+
+<link rel="stylesheet" href="/css/style.min.css?v=84edaf60">
+
+
+<link rel="stylesheet" href="/css/toc.min.css?v=d9987942">
+
+<script defer data-cfasync="false" src="/js/preloader.min.js?v=881cdc82"></script>
+
+</head>
+
+
+<body class="h-full fog-bg text-text-body">
+    <!-- Preloader: font CSS load + fonts.ready, or preloader.min.js deadline. -->
+    <div id="shiroPreloader" class="shiro-preloader" aria-hidden="true">
+        <div class="shiro-preloader-ripple" aria-hidden="true">
+            <span class="shiro-preloader-ring"></span>
+            <span class="shiro-preloader-ring"></span>
+        </div>
+    </div>
+    <a href="#main-content" class="shiro-skip-link">跳到正文</a>
+    
+    
+<svg width="0" height="0" class="absolute pointer-events-none" aria-hidden="true">
+    <defs>
+        <filter id="seal-roughness" x="-20%" y="-20%" width="140%" height="140%">
+            <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" />
+        </filter>
+        <filter id="text-erosion">
+            <feTurbulence type="fractalNoise" baseFrequency="0.15" numOctaves="1" result="noise" />
+            <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.5" />
+        </filter>
+    </defs>
+</svg>
+
+    
+
+    
+    <div id="progressBar" class="progress-bar" aria-hidden="true"></div>
+    
+    
+    <div id="backToTopSentinel" class="back-to-top-sentinel" aria-hidden="true"></div>
+    
+
+    <div class="min-h-full px-4 pt-14 pb-6 md:pb-5">
+
+        <!-- Paper Card -->
+        <div
+            class="paper mx-auto w-full max-w-4xl rounded-xl px-5 sm:px-8 md:px-12 lg:px-14 pt-10 pb-6 md:pt-12 md:pb-8">
+
+            
+
+
+<header data-pagefind-ignore>
+
+    <div class="flex items-start justify-center">
+        <div class="text-center">
+            <div class="relative inline-block">
+                
+                <p class="site-title">
+                    <a href="/">山水庄园</a>
+                </p>
+                
+                <!-- Seal: Mathematically Centered -->
+                
+                <div
+                    class="absolute left-full top-1/2 -translate-y-1/2 ml-1 sm:ml-4 origin-left scale-75 sm:scale-110">
+                    
+<svg width="52" height="52" viewBox="0 0 100 100" aria-hidden="true"
+    xmlns="http://www.w3.org/2000/svg">
+    <path d="M15,12 Q50,5 85,12 Q95,50 88,88 Q50,95 12,88 Q5,50 15,12 Z"
+        fill="var(--color-seal-fill)" filter="url(#seal-roughness)" opacity="0.92" />
+    <text x="50" y="50" text-anchor="middle" dominant-baseline="central"
+        font-size="42" fill="var(--color-on-seal)" filter="url(#text-erosion)"
+        class="seal-text select-none">山</text>
+</svg>
+
+                </div>
+                
+            </div>
+            
+            <p class="site-subtitle">
+                千里之行始于足下
+            </p>
+            
+            
+            
+            <div class="mt-3 sm:mt-4 flex items-center justify-center gap-2">
+                
+                
+                
+                <button id="themeToggle" type="button" class="focus-elegant header-pill-btn" aria-label="浅色" data-label-system="跟随系统" data-label-light="浅色" data-label-dark="深色" disabled>
+                    
+<svg data-icon="system" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="14" rx="2" stroke-width="1.5"/>
+    <path d="M8 21h8M12 17v4" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+                    
+<svg data-icon="light" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <circle cx="12" cy="12" r="4" stroke-width="1.5"/>
+    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" stroke-width="1.5" stroke-linecap="round"/>
+</svg>
+
+                    
+<svg data-icon="dark" class="size-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+
+                </button>
+                
+                
+                
+                <button id="searchToggle" type="button" class="focus-elegant header-pill-btn" aria-haspopup="dialog" aria-expanded="false" aria-label="搜索" disabled>
+                    
+<svg class="size-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <circle cx="11" cy="11" r="7"></circle>
+    <path d="M21 21l-4.35-4.35"></path>
+</svg>
+
+                </button>
+                
+            </div>
+            
+        </div>
+    </div>
+</header>
+
+<!-- Navigation -->
+
+<nav class="mt-8 md:mt-10" aria-label="菜单" data-pagefind-ignore>
+    <!-- Mobile Toggle -->
+    <div class="flex items-center justify-center md:hidden">
+        
+        <button id="menuBtn" type="button"
+            class="focus-elegant inline-flex cursor-pointer items-center gap-2 rounded-full border border-border-strong bg-paper/95 px-4 py-2 text-sm text-text-body shadow-xs"
+            aria-expanded="false" aria-controls="mobileMenu" disabled>
+            <span class="text-base leading-none tracking-widest">菜单</span>
+            
+<svg class="size-4 text-text-chrome transition-transform duration-200" id="menuChevron"
+    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+    <path fill-rule="evenodd"
+        d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 10.94l3.71-3.71a.75.75 0 1 1 1.06 1.06l-4.24 4.24a.75.75 0 0 1-1.06 0L5.21 8.29a.75.75 0 0 1 .02-1.08z"
+        clip-rule="evenodd" />
+</svg>
+
+        </button>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="hidden md:block">
+        <ul class="nav-desktop flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-base text-text-body px-4">
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/">首页</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/archives">归档</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/categories">分类</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/tags">标签</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="/about">关于</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="https://github.com/Galaxy-Rigel" target="_blank" rel="noopener noreferrer">GitHub</a>
+</li>
+            
+            <li class="text-text-subtle select-none" role="separator" aria-hidden="true">/</li>
+            
+            
+            <li>
+
+
+<a class="nav-desktop-link focus-elegant rounded-md px-2 py-1 hover:text-seal transition-colors"
+    href="mailto:822616692@qq.com">Email</a>
+</li>
+            
+            
+        </ul>
+    </div>
+
+    <!-- Mobile Menu Panel: open without JS; html.js collapses before paint until toggled. -->
+    <div id="mobileMenu" class="menu-panel md:hidden mt-4" data-open="false">
+        <ul
+            class="mx-auto max-w-sm max-h-menu overflow-y-auto rounded-2xl border border-border-strong bg-paper/95 shadow-xs">
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/">首页</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/archives">归档</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/categories">分类</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/tags">标签</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="/about">关于</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="https://github.com/Galaxy-Rigel" target="_blank" rel="noopener noreferrer">GitHub</a>
+</li>
+            
+            <li class="h-px bg-border-decorative" role="separator" aria-hidden="true"></li>
+            
+            
+            <li>
+
+
+<a class="focus-elegant block px-6 py-3 text-center text-text-body hover:text-seal hover:bg-seal/5 transition-colors"
+    href="mailto:822616692@qq.com">Email</a>
+</li>
+            
+            
+        </ul>
+    </div>
+    
+    <script data-cfasync="false">
+    if (document.documentElement.classList.contains('js')) {
+        var menuPanel = document.getElementById('mobileMenu');
+        if (menuPanel) menuPanel.inert = true;
+    }
+    </script>
+</nav>
+
+
+
+            <!-- Main Content -->
+            <main id="main-content" class="section-divider" tabindex="-1">
+                
+
+
+
+
+
+
+
+
+<article class="py-2">
+    <header class="text-center mb-8">
+        
+        <h1 class="page-title mb-4" data-pagefind-body data-pagefind-meta="title">
+            GitHub 热榜｜2027-01-02：Agent 周边的生意还在膨胀，头部 star 冲到 50 万
+        </h1>
+        
+        
+
+
+
+
+
+
+
+
+<div class="mb-4 flex flex-wrap items-center justify-center gap-y-1 text-text-chrome gap-x-3 text-xs sm:gap-x-4 sm:text-sm">
+    <div class="flex items-center gap-1.5">
+        
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+</svg>
+
+        <a href="/archives/2027/" class="oldstyle-nums link-chrome"><time datetime="2027-01-02">2027/01/02</time></a>
+    </div>
+    
+        <span class="select-none text-text-faint" aria-hidden="true">•</span>
+        <div class="flex items-center gap-1.5">
+            
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+</svg>
+
+            
+                
+                
+                <span class="flex flex-wrap items-center gap-x-1.5 gap-y-0.5" role="list">
+                    
+                    <span class="inline-flex items-center gap-1.5" role="listitem">
+                        
+                        
+                        <a class="link-chrome" href="/categories/GitHub-%E7%83%AD%E6%A6%9C/" title="GitHub 热榜">GitHub 热榜</a>
+                        
+                        
+                    </span>
+                    
+                </span>
+            
+        </div>
+    
+    
+        <span class="select-none text-text-faint" aria-hidden="true">•</span>
+        
+        <div class="flex items-center gap-1.5 oldstyle-nums" title="字数 / 阅读时长">
+            
+<svg class="size-3.5 text-text-subtle shrink-0 sm:size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
+</svg>
+
+            
+            <span aria-label="字数: 2.6k">2.6k</span>
+            
+            
+            <span class="select-none text-text-faint" aria-hidden="true">/</span>
+            
+            
+            <span aria-label="阅读时长: 9 分钟">9 分钟</span>
+            
+        </div>
+    
+</div>
+
+        
+    </header>
+
+    
+    
+<!-- Inline TOC (viewports below the `toc` breakpoint, where the fixed sidebar cannot fit beside the paper card).
+     html.js collapses the body before paint; toggle is disabled until toc.js binds. No-JS keeps body open. -->
+<nav id="tocInline" class="toc-inline toc:hidden mb-8" aria-label="目录" data-pagefind-ignore>
+    <button type="button" class="toc-toggle" aria-expanded="false" aria-controls="tocInlineBody" disabled>
+        <span class="toc-toggle-title">目录</span>
+        
+<svg class="toc-chevron size-4 text-text-chrome transition-transform duration-200"
+    viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+    <path fill-rule="evenodd"
+        d="M5.23 7.21a.75.75 0 0 1 1.06.02L10 10.94l3.71-3.71a.75.75 0 1 1 1.06 1.06l-4.24 4.24a.75.75 0 0 1-1.06 0L5.21 8.29a.75.75 0 0 1 .02-1.08z"
+        clip-rule="evenodd" />
+</svg>
+
+    </button>
+    <div class="toc-body" id="tocInlineBody" data-open="false"><ul class="toc-list"><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E6%9C%AC%E5%91%A8%E6%B6%A8%E6%98%9F%E6%9C%80%E5%BF%AB" data-target="一、本周涨星最快">一、本周涨星最快</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%85%B6%E4%BB%96%E5%80%BC%E5%BE%97%E4%B8%80%E7%9C%8B" data-target="二、其他值得一看">二、其他值得一看</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%85%B3%E6%B3%A8%E5%BA%A6%E6%9C%80%E9%AB%98" data-target="三、关注度最高">三、关注度最高</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E" data-target="写在最后">写在最后</a></li></ul></div>
+    
+    <script data-cfasync="false">
+    if (document.documentElement.classList.contains('js')) {
+        var tocBody = document.getElementById('tocInlineBody');
+        if (tocBody) tocBody.inert = true;
+    }
+    </script>
+</nav>
+
+<!-- Sidebar TOC (`toc` breakpoint and up; see --breakpoint-toc in source/css/_core/tokens.css) -->
+<nav id="tocSidebar" class="toc-sidebar hidden toc:block" aria-label="目录" data-pagefind-ignore>
+    <div class="toc-sidebar-inner">
+        <p class="toc-sidebar-title">目录</p>
+        <div class="toc-body"><ul class="toc-list"><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%80%E3%80%81%E6%9C%AC%E5%91%A8%E6%B6%A8%E6%98%9F%E6%9C%80%E5%BF%AB" data-target="一、本周涨星最快">一、本周涨星最快</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%BA%8C%E3%80%81%E5%85%B6%E4%BB%96%E5%80%BC%E5%BE%97%E4%B8%80%E7%9C%8B" data-target="二、其他值得一看">二、其他值得一看</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E4%B8%89%E3%80%81%E5%85%B3%E6%B3%A8%E5%BA%A6%E6%9C%80%E9%AB%98" data-target="三、关注度最高">三、关注度最高</a></li><li class="toc-item" data-level="0"><a class="toc-link" href="#%E5%86%99%E5%9C%A8%E6%9C%80%E5%90%8E" data-target="写在最后">写在最后</a></li></ul></div>
+    </div>
+</nav>
+
+    
+
+    <div class="prose-shiro" data-pagefind-body>
+        <p>「GitHub 热榜」是「山水庄园」收集 GitHub 上热门 AI 开源项目的专栏。数据来自 GitHub Trending 的日榜、周榜和月榜，另外参考了 GitHub 上 AI 主题里 star 最高的项目。所有 star 数字都是 2027 年 1 月 2 日页面上的快照。</p>
+<span id="more"></span>
+
+<p>上一期（12 月 30 日）上榜的那几位，这一期基本都还在周榜上，只是排了个新顺序；真正有意思的是新冒出来的几个：有让 agent 直接出片的渲染引擎，有给运营写的技能包，还有把「最懒的资深开发」塞进 agent 的。</p>
+<h2 id="一、本周涨星最快"><a href="#一、本周涨星最快" class="headerlink" title="一、本周涨星最快"></a>一、本周涨星最快</h2><p>先说上一期的老面孔，数字都还在涨：</p>
+<ul>
+<li><strong>BitterSecurity&#x2F;Decepticon</strong> — 本周 +9,949，总 34,453（上期 30,760，还是周榜第一）。自主红队 Agent，自动化渗透测试与攻击模拟。</li>
+<li><strong>0x0funky&#x2F;agent-sprite-forge</strong> — 本周 +9,273，总 16,821（上期 13,535）。Agent skills 生成 2D 游戏美术：角色、精灵图、动画、地图。</li>
+<li><strong>Panniantong&#x2F;Agent-Reach</strong> — 本周 +8,655，总 132,314（上期 130,587）。给 Agent 装上「眼睛」，一条 CLI 读遍小红书、B站、YouTube、Reddit、X、GitHub。</li>
+<li><strong>Thysrael&#x2F;Horizon</strong> — 本周 +7,767，总 25,336（上期 24,041）。开源的个人 AI 新闻雷达，每日双语简报。</li>
+<li><strong>kalil0321&#x2F;reverse-api-engineer</strong> — 本周 +7,012，总 18,551（上期 15,544）。把网站逆向成带类型的 API 客户端。</li>
+<li><strong>nextlevelbuilder&#x2F;ui-ux-pro-max-skill</strong> — 本周 +6,816，总 178,097（上期 175,970）。给 AI 用的 UI&#x2F;UX 设计技能。</li>
+<li><strong>opendatalab&#x2F;MinerU</strong> — 本周 +5,320，总 91,071（上期 89,127）。把 PDF、Office 文档转成 LLM 友好的 markdown&#x2F;JSON。</li>
+</ul>
+<p>这一周真正的新面孔是下面这几个：</p>
+<ol>
+<li><strong>shinyobjectz&#x2F;raea</strong> — 本周 +3,557，总 star 10,390<br>Render Anything Engine：跟你的 AI agent 说一句要什么，它在你自己的电脑上渲染视频、广告片、动效、3D 和游戏。引擎用 TypeScript 写（Solid + Three.js），安装只要一行脚本，不需要账号，自带的 skill 会教 Claude Code、Codex 这类能跑命令的 agent 怎么用。收它的原因：本周新上榜的项目里涨星最快，跟上一期的 Leonxlnx&#x2F;cinetic 是同一个赛道——让 coding agent 直接「出片」。</li>
+<li><strong>sergebulaev&#x2F;linkedin-skills</strong> — 本周 +3,072，总 star 9,998<br>给 Claude Code 和 Codex 的 12 个 LinkedIn 技能：写帖子、写评论、写回复，模仿你的语气、去掉 AI 腔，而且发布前一定先等你确认。同一个团队还给 X、Instagram、YouTube 做了同款技能包。收它的原因：skills 已经卷到运营岗了，一行代码不用写，装完直接拿来写文案。</li>
+<li><strong>anhao&#x2F;ai-pose-gallery-zh</strong> — 本周 +2,851，总 star 14,052<br>中文版 AI 角色参考与合成工作台，四合一：1,000 张原创角色卡（三视图 + 服装拆解）、1,439 张素体姿势 + 1,439 张深度图、3,224 套服装、1,499 位人像，一共 14,022 张本地高清图，带 ComfyUI 插件和 Remote MCP 端点。收它的原因：AI 绘画圈的「素材库 + 工作流」，中文作者维护，fork 有 3,508。注意 README 里写了免责声明，图库含 18+ 素体素材，默认用 SFW 安全模式隐藏。</li>
+<li><strong>OpenBMB&#x2F;VoxCPM</strong> — 本周 +2,621，总 star 47,313<br>面壁智能的 tokenizer-free TTS。最新的 VoxCPM2 是 2B 参数的模型，用了 200 万小时以上的多语种语音数据，支持 30 种语言外加四川话、粤语、吴语等 10 种中文方言；能用一句自然语言描述「设计」出一个新音色，也能用几秒参考音频克隆，直接输出 48kHz 音频，RTX 4090 上实时率低到 0.3，Apache-2.0 可商用。收它的原因：开源 TTS 里少有的「能设计音色 + 能商用」组合。</li>
+<li><strong>bytedance&#x2F;deer-flow</strong> — 本周 +1,784，总 star 88,664<br>字节开源的 super agent harness：编排子 agent、记忆和沙箱，靠可扩展的 skills 做长周期任务。现在的 2.0 是推倒重写，跟 1.x 不共享代码。收它的原因：不是新项目，但 8.8 万 star 还能稳在周榜上，是开源 agent harness 里体量最大的之一。</li>
+<li><strong>NVIDIA&#x2F;warp</strong> — 本周 +1,550，总 star 9,107<br>Python 写的 GPU 加速仿真、机器人和机器学习框架：把普通 Python 函数 JIT 编译成能在 CPU 或 GPU 上跑的 kernel，可微，能接进 PyTorch、JAX 的训练管线。收它的原因：做物理仿真和具身智能的人绕不开的基建，这周意外进了周榜。</li>
+</ol>
+<h2 id="二、其他值得一看"><a href="#二、其他值得一看" class="headerlink" title="二、其他值得一看"></a>二、其他值得一看</h2><ul>
+<li><strong>KeygraphHQ&#x2F;shannon</strong> — 今日 +444，总 56,551。自主 AI 渗透测试员，读源码找攻击路径，然后真的去执行 exploit 证明漏洞，「No exploit, no report」。<code>npx</code> 就能跑，AGPL-3.0。</li>
+<li><strong>stablyai&#x2F;orca</strong> — 本月 +81,861，总 230,290（月榜涨星第一）。用你自己的 Claude Code 或 Codex 订阅跑一群 bot：在 Slack、Linear、GitHub 里派个活，回来收一个测过的 PR；聊天界面和原生 CLI 之间可以带着上下文来回切，也能把大任务拆给 worker agent。</li>
+<li><strong>ccch1mneyyy&#x2F;dsh-Go</strong> — 本月 +54,919，总 89,075。社区做的 DeepSeek Harness 客户端，把 DSH 和 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode 等 agent 装进手机和电脑（Android、iOS、鸿蒙、Windows、macOS、Linux），能通过 SSH 连没装 DSH 的机器；「Agent Hive」还把多台设备上的 agent 拉进一张蜂巢图里协作。</li>
+<li><strong>VoltAgent&#x2F;awesome-design-md</strong> — 本月 +20,557，总 150,452。从真实网站提取的 DESIGN.md 合集：复制一份到项目根目录，让 agent 照着生成风格统一的页面。没有 Figma、没有 JSON schema，就是一个 markdown 文件。</li>
+<li><strong>mksglu&#x2F;context-mode</strong> — 本月 +11,168，总 45,667。本地插件，把工具输出挡在 agent 的上下文窗口之外：完整结果存进本机 SQLite 的 FTS5 索引，agent 只拿它要的那一段，支持 11 种 coding agent。</li>
+<li><strong>thesysdev&#x2F;openui</strong> — 本月 +13,793，总 29,483。生成式 UI 的开放标准，框架无关，React、Vue、Svelte、Angular、SwiftUI、Jetpack Compose 都有官方运行时。</li>
+<li><strong>hatchet-dev&#x2F;hatchet</strong> — 今日 +309，总 9,212。Go 写的后台任务、AI agent 和持久化工作流编排引擎，支持 Python、TypeScript、Go、Ruby。</li>
+<li><strong>OpenBMB&#x2F;MiniCPM-o</strong> — 今日 +362，总 28,434。12 月 29 日刚开源的 MiniCPM-o 5.5：35B-A3B 的 MoE 架构，主打全双工全模态，边看、边听、边说，边想边做。</li>
+<li><strong>NVIDIA&#x2F;SkillEvaluator</strong> — 今日 +177，总 6,022。给 agent skill 做体检的工具：质量、安全、重叠度、harness 兼容性，还能对比「有 skill &#x2F; 没 skill」跑同一批任务的实际差别，附 CI 模板。收它的原因：skills 泛滥之后，「怎么评」成了新问题，NVIDIA 先出了工具。</li>
+<li><strong>t8y2&#x2F;motty</strong> — 今日 +124，总 7,063。Go 写的桌面 SSH 客户端：终端、SFTP 面板、端口转发、远程桌面和一个 AI 助手共用一个窗口，AI 助手能直接读同一个终端；也能在浏览器里通过 Docker 跑。</li>
+<li><strong>huggingface&#x2F;speech-to-speech</strong> — 今日 +195，总 14,858。用开源模型搭语音 agent（语音进、语音出）。</li>
+<li><strong>AlexsJones&#x2F;llmfit</strong> — 今日 +45，总 42,556。Rust 写的：一条命令查你的硬件（CPU、内存、显卡、显存）能跑哪些开源模型，还加了 GPU 集群规划和实测 benchmark。</li>
+<li><strong>Gamer92000&#x2F;echo-dot-assist</strong> — 本周 +1,356，总 4,967。把 Amazon Echo Dot 改造成 Home Assistant 的本地语音卫星：保留原厂麦克风处理和唤醒词，只换掉 Alexa 后端。智能家居向，不算纯 AI，但思路挺妙。</li>
+</ul>
+<h2 id="三、关注度最高"><a href="#三、关注度最高" class="headerlink" title="三、关注度最高"></a>三、关注度最高</h2><ul>
+<li><strong>morluto&#x2F;rea</strong> — 总 star 519,773（AI 主题里最高）。REA：Reverse Engineer Anything。让你的 coding agent 在本地「看进」一个 app、游戏或网站的内部：分析函数、模块关系、网络请求，给结论时附上证据，也说明它检查到哪为止。通过 MCP 接入，可以配合 Hopper、Ghidra、IDA 等工具做原生分析，MIT 许可。4 月才建的仓库，已经 52 万 star。</li>
+<li><strong>openclaw&#x2F;openclaw</strong> — 总 397,277。在你自己设备上跑的开源 AI 助手，住进 Discord、iMessage、Slack、Teams、Telegram、WhatsApp 等 20 多个聊天渠道，也有 macOS、iOS、Android、Windows、Linux 原生 app。一个 Gateway，一个人用或多人共用都行，数据留在自己手里。</li>
+<li><strong>mattpocock&#x2F;skills</strong> — 总 365,140（今日 +1,051，日榜第二）。上期说过，Matt Pocock 的「给真正工程师的技能包」，数字又涨了 4 千。</li>
+<li><strong>obra&#x2F;superpowers</strong> — 总 347,075。给 coding agent 的整套软件开发方法论：先问清你到底想做什么，再出 spec、出计划，然后按真正的红绿 TDD 实现，全部建立在一组可组合的 skills 上。支持 Claude Code、Codex、Cursor、Gemini CLI、OpenCode、Copilot CLI 等近 20 种 agent。</li>
+<li><strong>affaan-m&#x2F;ECC</strong> — 总 333,254。自称「agent harness 操作系统」：把 plan → test → implement → review → verify → remember → improve 这套工程流程做成插件装一次，跨 7 种 harness 通用，还能把反复奏效的做法沉淀成可复用的 skill。</li>
+<li><strong>stablyai&#x2F;orca</strong> — 总 230,290（见上，月榜涨星第一）。</li>
+<li><strong>firecrawl&#x2F;firecrawl</strong> — 总 228,573（今日 +909）。给 agent 接网的「知识基建」：抓网页、搜索，再加上自己的 Alexandria 资料库。</li>
+<li><strong>DietrichGebert&#x2F;ponytail</strong> — 总 224,008。把「最懒的资深开发」塞进你的 agent：能一行解决就绝不写五十行。README 说同一个 agent 在 Claude Code 里跑了 39 个任务做对比，代码少 53%、时间少 41%、成本少 26%、token 少 45%，而 98% 的风险逻辑带着测试（不用它时是 68%）。关键是它懒但不偷工：校验、错误处理、安全、无障碍不砍。</li>
+<li><strong>Graphify-Labs&#x2F;graphify</strong> — 总 168,225。把代码库变成可查询的知识图谱，给 agent 跨会话复用的上下文：代码用 tree-sitter 解析、纯本地、不走 LLM，文档和 PDF 才做语义那一遍；不是向量索引，是真的图，每条边都标明是原文里就有还是推断的。</li>
+<li><strong>n8n-io&#x2F;n8n</strong> — 总 216,260。老牌工作流自动化平台，现在主打原生 AI 能力。</li>
+<li><strong>ollama&#x2F;ollama</strong> — 总 192,180。本地跑开源模型的老面孔。</li>
+<li><strong>VoltAgent&#x2F;awesome-design-md</strong> — 总 150,452（见上）。</li>
+<li>再往下还是那些熟脸：<strong>transformers</strong> 170,629、<strong>stable-diffusion-webui</strong> 165,535、<strong>dify</strong> 164,100、<strong>open-webui</strong> 162,706、<strong>JavaGuide</strong> 160,162、<strong>spec-kit</strong> 157,958、<strong>ComfyUI</strong> 154,327、<strong>MoneyPrinterTurbo</strong> 151,768、<strong>langchain</strong> 151,445。</li>
+</ul>
+<h2 id="写在最后"><a href="#写在最后" class="headerlink" title="写在最后"></a>写在最后</h2><p>连着两期看下来，有三个感觉：</p>
+<p>第一，<strong>skills 还在统治榜单，但开始分岗了</strong>。写代码的有 superpowers、ECC、ponytail，做设计的有 awesome-design-md、ui-ux-pro-max-skill，做运营的有 linkedin-skills，现在连「给 skill 做质检」的都出来了（NVIDIA&#x2F;SkillEvaluator）。一个生态该有的环节，几个月内就补齐了。</p>
+<p>第二，<strong>头部的 star 数已经不太像正常开源项目了</strong>。52 万的 morluto&#x2F;rea、39 万的 openclaw、34 万的 superpowers，而且几乎都是 2025 年底到 2026 年新建的仓库。star 越来越像「收藏数」，参考可以，别拿它当使用量。</p>
+<p>第三，<strong>新面孔的题目在变</strong>：从「能不能做」变成了「做得省不省、好不好看」。这周涨起来的是渲染（raea）、语音（VoxCPM、MiniCPM-o），还有专门帮 agent 省 token 的（ponytail、context-mode）。agent 不缺能力了，开始缺成本和品位了。</p>
+
+    </div>
+
+    <!-- Tags -->
+    
+    <div class="mt-8 flex flex-wrap gap-2">
+        
+        
+<a href="/tags/AI/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    AI
+    
+</a>
+
+        
+        
+<a href="/tags/GitHub/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    GitHub
+    
+</a>
+
+        
+        
+<a href="/tags/%E5%BC%80%E6%BA%90/" class="tag-pill">
+    <svg class="size-3 text-text-subtle mr-2 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z" />
+        <circle cx="7.5" cy="7.5" r=".5" fill="currentColor" />
+    </svg>
+    开源
+    
+</a>
+
+        
+    </div>
+    
+
+    
+    <!-- Post Navigation: Hexo's page.prev = newer post, page.next = older post -->
+    <nav class="section-divider flex justify-between items-center text-sm md:text-base" aria-label="文章导航">
+        
+        <div aria-hidden="true"></div>
+        
+
+        
+        <a href="/post/AI%E7%83%AD%E7%82%B9-2027-01-01/" class="post-nav-link group text-right" title="AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型" aria-label="上一篇（更旧）: AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型">
+            <span class="post-nav-title">AI 热点｜2027-01-01：OpenAI 偷传本地代码、Anthropic 又漏了聊天标题、4 人 60 天训出 2.66T 开源模型</span>
+            <span aria-hidden="true">&rarr;</span>
+        </a>
+        
+    </nav>
+
+
+    
+    
+</article>
+
+
+            </main>
+
+            <footer class="section-divider site-footer" data-pagefind-ignore>
+    <div class="site-footer-meta text-center text-sm text-text-chrome leading-relaxed">
+        <p class="site-footer-welcome">欢迎来到山水庄园，请喝茶 o(*￣︶￣*)o</p>
+        <p>&copy; <span class="oldstyle-nums">2020–2027</span> 山水庄园</p>
+        <p class="font-eng text-footnote tracking-wide opacity-90">Elegant theme by <a href="https://github.com/Acris/hexo-theme-shiro" target="_blank" rel="noopener noreferrer" class="link-chrome">Shiro</a> · Made by <a href="https://acris.me" target="_blank" rel="noopener noreferrer" class="link-chrome">Acris</a>
+                        with <span aria-label="love" title="love">❤️</span></p>
+    </div>
+</footer>
+
+        </div>
+
+        <!-- Note Text — decorative aside, not part of main content or footer -->
+        <aside class="mt-4 text-center" aria-hidden="true" role="presentation">
+            <p class="site-note font-title text-xs sm:text-sm text-text-subtle/70 tracking-note select-none" lang="ja">
+                白は、余白の名。
+            </p>
+        </aside>
+    </div>
+
+    
+    <button id="backToTop" type="button" class="back-to-top" data-visible="false" aria-label="回到顶部" hidden>
+        <svg class="size-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+    
+    
+    
+    <div class="shiro-search-components" data-pagefind-ignore>
+        <pagefind-config bundle-path="/pagefind/" base-url="/" lang="zh"></pagefind-config>
+        <pagefind-modal reset-on-close>
+            <pagefind-modal-header>
+                <pagefind-input placeholder="搜索文章…"></pagefind-input>
+            </pagefind-modal-header>
+            <pagefind-modal-body>
+                <pagefind-summary></pagefind-summary>
+                <pagefind-results></pagefind-results>
+            </pagefind-modal-body>
+            <pagefind-modal-footer>
+                <pagefind-keyboard-hints></pagefind-keyboard-hints>
+            </pagefind-modal-footer>
+        </pagefind-modal>
+    </div>
+    
+
+    <!-- Scripts -->
+    
+    
+    <script>
+        
+        
+        (window.__shiro = window.__shiro || {})["pagefindBase"] = "/pagefind/";
+        (window.__shiro = window.__shiro || {})["searchCss"] = "/css/search.min.css?v=c845a359";
+        
+        
+        
+    </script>
+    
+    
+    <script defer src="/js/runtime.min.js?v=71138c68"></script>
+    
+    <script defer src="/js/search-bootstrap.min.js?v=e6ff1f0d"></script>
+    
+    <script defer src="/js/toc.min.js?v=3e0cca47"></script>
+    
+    <script defer src="/js/progress.min.js?v=d01e3a23"></script>
+    
+    <script defer src="/js/back-to-top.min.js?v=ff36a748"></script>
+    
+    <script defer src="/js/theme-toggle.min.js?v=04b6578e"></script>
+    
+    <script defer src="/js/mobile-menu.min.js?v=40df95a6"></script>
+    
+    
+
+    
+
+</body>
+</html>
